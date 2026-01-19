@@ -1,0 +1,39 @@
+/* Persona 3 - Estilo Pílula com Degradê */
+
+/* Configuração da Barra Principal */
+window#waybar {
+    background: linear-gradient(90deg, #0f172a 0%, #1e293b 100%); /* Azul Marinho profundo */
+    border-radius: 15px;
+    border: 1px solid rgba(125, 211, 252, 0.2);
+    margin: 5px 0;
+}
+
+/* Estilo dos Módulos (As Pílulas) */
+#workspaces,
+#clock,
+#cpu,
+#memory,
+#temperature,
+#network,
+#pulseaudio,
+#custom-launcher {
+    background-color: rgba(15, 23, 42, 0.85); /* Fundo escuro para destacar o texto */
+    color: #7dd3fc; /* Azul claro (seu FG) */
+    border-radius: 20px;
+    padding: 0 15px;
+    margin: 4px 6px;
+    border: 1px solid rgba(125, 211, 252, 0.1);
+}
+
+/* Destaque para o Workspace Ativo */
+#workspaces button.active {
+    color: #ffffff;
+    background-color: #7dd3fc;
+    border-radius: 20px;
+}
+
+/* Unificando as cores de status para não ter conflito */
+@define-color red #7dd3fc;
+@define-color blue #7dd3fc;
+@define-color yellow #7dd3fc;
+@define-color green #7dd3fc;

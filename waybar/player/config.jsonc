@@ -1,0 +1,43 @@
+{
+  "layer": "top",
+  "position": "bottom",
+  "margin-bottom": 10,
+    "margin-left": 15,  // Adicione isso para desgrudar da esquerda
+    "margin-right": 15, // Adicione isso para desgrudar da direita
+  "spacing": 6,
+
+  "modules-left": ["custom/artist"],
+  "modules-center": ["custom/prev", "custom/play_pause", "custom/next"],
+  "modules-right": ["custom/title"],
+
+  "custom/artist": {
+    "format": " {}",
+    "exec": "playerctl metadata --format '{{ artist }}'",
+    "interval": 2,
+    "max-length": 25
+  },
+
+  "custom/title": {
+    "format": " {}",
+    "exec": "playerctl metadata --format '{{ title }}'",
+    "interval": 2,
+    "max-length": 35
+  },
+
+  "custom/play_pause": {
+    "format": "{}",
+    "exec": "sh -c 'playerctl status 2>/dev/null | grep -q Playing && echo \"\" || echo \"\"'",
+    "on-click": "playerctl play-pause",
+    "interval": 1
+  },
+
+  "custom/prev": {
+    "format": "",
+    "on-click": "playerctl previous"
+  },
+
+  "custom/next": {
+    "format": "",
+    "on-click": "playerctl next"
+  }
+}

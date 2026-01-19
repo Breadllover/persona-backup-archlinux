@@ -1,0 +1,3 @@
+IBUS_ADDRESS=unix:path=/run/user/1000/bus,fcitx_random_string=0fd8bfa8bbc74473953f967f44e3cd94
+IBUS_DAEMON_PID=18716
+

@@ -1,0 +1,3406 @@
+[2025-12-27 12:53:10.365] [error] (main)         Failed to connect WS: UserNotLoggedInError: user not logged in
+    at HydraApi.validateOptions (file:///opt/Hydra/resources/app.asar/out/main/index.js:5992:37)
+    at HydraApi.post (file:///opt/Hydra/resources/app.asar/out/main/index.js:6012:16)
+    at WSClient.connect (file:///opt/Hydra/resources/app.asar/out/main/index.js:5691:40)
+    at file:///opt/Hydra/resources/app.asar/out/main/index.js:30519:18
+    at async loadState (file:///opt/Hydra/resources/app.asar/out/main/index.js:30513:5)
+    at async file:///opt/Hydra/resources/app.asar/out/main/index.js:30624:5
+[2025-12-27 12:53:11.369] [error] (main)         Failed to connect WS: UserNotLoggedInError: user not logged in
+    at HydraApi.validateOptions (file:///opt/Hydra/resources/app.asar/out/main/index.js:5992:37)
+    at HydraApi.post (file:///opt/Hydra/resources/app.asar/out/main/index.js:6012:16)
+    at WSClient.connect (file:///opt/Hydra/resources/app.asar/out/main/index.js:5691:40)
+    at Timeout._onTimeout (file:///opt/Hydra/resources/app.asar/out/main/index.js:5739:20)
+    at listOnTimeout (node:internal/timers:588:17)
+    at process.processTimers (node:internal/timers:523:7)
+[2025-12-27 12:53:14.196] [error]                Unhandled rejection {
+  message: 'Error',
+  name: 'AggregateError',
+  stack: 'AggregateError: Error\n' +
+    '    at AxiosError.from (file:///opt/Hydra/resources/app.asar/node_modules/axios/lib/core/AxiosError.js:96:14)\n' +
+    '    at RedirectableRequest.handleRequestError (file:///opt/Hydra/resources/app.asar/node_modules/axios/lib/adapters/http.js:638:25)\n' +
+    '    at RedirectableRequest.emit (node:events:519:28)\n' +
+    '    at eventHandlers.<computed> (/opt/Hydra/resources/app.asar/node_modules/follow-redirects/index.js:49:24)\n' +
+    '    at ClientRequest.emit (node:events:519:28)\n' +
+    '    at emitErrorEvent (node:_http_client:105:11)\n' +
+    '    at TLSSocket.socketErrorListener (node:_http_client:518:5)\n' +
+    '    at TLSSocket.emit (node:events:519:28)\n' +
+    '    at emitErrorNT (node:internal/streams/destroy:170:8)\n' +
+    '    at emitErrorCloseNT (node:internal/streams/destroy:129:3)\n' +
+    '    at Axios.request (file:///opt/Hydra/resources/app.asar/node_modules/axios/lib/core/Axios.js:45:41)\n' +
+    '    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)\n' +
+    '    at async CommonRedistManager.downloadCommonRedist (file:///opt/Hydra/resources/app.asar/out/main/index.js:15059:30)',
+  config: {
+    transitional: {
+      silentJSONParsing: true,
+      forcedJSONParsing: true,
+      clarifyTimeoutError: false
+    },
+    adapter: [ 'xhr', 'http', 'fetch' ],
+    transformRequest: [
+      '[function] function transformRequest(data, headers) {\n' +
+        "    const contentType = headers.getContentType() || '';\n" +
+        "    const hasJSONContentType = contentType.indexOf('application/json') > -1;\n" +
+        '    const isObjectPayload = utils.isObject(data);\n' +
+        '\n' +
+        '    if (isObjectPayload && utils.isHTMLForm(data)) {\n' +
+        '      data = new FormData(data);\n' +
+        '    }\n' +
+        '\n' +
+        '    const isFormData = utils.isFormData(data);\n' +
+        '\n' +
+        '    if (isFormData) {\n' +
+        '      return hasJSONContentType ? JSON.stringify(formDataToJSON(data)) : data;\n' +
+        '    }\n' +
+        '\n' +
+        '    if (utils.isArrayBuffer(data) ||\n' +
+        '      utils.isBuffer(data) ||\n' +
+        '      utils.isStream(data) ||\n' +
+        '      utils.isFile(data) ||\n' +
+        '      utils.isBlob(data) ||\n' +
+        '      utils.isReadableStream(data)\n' +
+        '    ) {\n' +
+        '      return data;\n' +
+        '    }\n' +
+        '    if (utils.isArrayBufferView(data)) {\n' +
+        '      return data.buffer;\n' +
+        '    }\n' +
+        '    if (utils.isURLSearchParams(data)) {\n' +
+        "      headers.setContentType('application/x-www-form-urlencoded;charset=utf-8', false);\n" +
+        '      return data.toString();\n' +
+        '    }\n' +
+        '\n' +
+        '    let isFileList;\n' +
+        '\n' +
+        '    if (isObjectPayload) {\n' +
+        "      if (contentType.indexOf('application/x-www-form-urlencoded') > -1) {\n" +
+        '        return toURLEncodedForm(data, this.formSerializer).toString();\n' +
+        '      }\n' +
+        '\n' +
+        "      if ((isFileList = utils.isFileList(data)) || contentType.indexOf('multipart/form-data') > -1) {\n" +
+        '        const _FormData = this.env && this.env.FormData;\n' +
+        '\n' +
+        '        return toFormData(\n' +
+        "          isFileList ? {'files[]': data} : data,\n" +
+        '          _FormData && new _FormData(),\n' +
+        '          this.formSerializer\n' +
+        '        );\n' +
+        '      }\n' +
+        '    }\n' +
+        '\n' +
+        '    if (isObjectPayload || hasJSONContentType ) {\n' +
+        "      headers.setContentType('application/json', false);\n" +
+        '      return stringifySafely(data);\n' +
+        '    }\n' +
+        '\n' +
+        '    return data;\n' +
+        '  }'
+    ],
+    transformResponse: [
+      '[function] function transformResponse(data) {\n' +
+        '    const transitional = this.transitional || defaults.transitional;\n' +
+        '    const forcedJSONParsing = transitional && transitional.forcedJSONParsing;\n' +
+        "    const JSONRequested = this.responseType === 'json';\n" +
+        '\n' +
+        '    if (utils.isResponse(data) || utils.isReadableStream(data)) {\n' +
+        '      return data;\n' +
+        '    }\n' +
+        '\n' +
+        '    if (data && utils.isString(data) && ((forcedJSONParsing && !this.responseType) || JSONRequested)) {\n' +
+        '      const silentJSONParsing = transitional && transitional.silentJSONParsing;\n' +
+        '      const strictJSONParsing = !silentJSONParsing && JSONRequested;\n' +
+        '\n' +
+        '      try {\n' +
+        '        return JSON.parse(data, this.parseReviver);\n' +
+        '      } catch (e) {\n' +
+        '        if (strictJSONParsing) {\n' +
+        "          if (e.name === 'SyntaxError') {\n" +
+        '            throw AxiosError.from(e, AxiosError.ERR_BAD_RESPONSE, this, null, this.response);\n' +
+        '          }\n' +
+        '          throw e;\n' +
+        '        }\n' +
+        '      }\n' +
+        '    }\n' +
+        '\n' +
+        '    return data;\n' +
+        '  }'
+    ],
+    timeout: 0,
+    xsrfCookieName: 'XSRF-TOKEN',
+    xsrfHeaderName: 'X-XSRF-TOKEN',
+    maxContentLength: -1,
+    maxBodyLength: -1,
+    env: {
+      FormData: '[function] function FormData(options) {\n' +
+        '  if (!(this instanceof FormData)) {\n' +
+        '    return new FormData(options);\n' +
+        '  }\n' +
+        '\n' +
+        '  this._overheadLength = 0;\n' +
+        '  this._valueLength = 0;\n' +
+        '  this._valuesToMeasure = [];\n' +
+        '\n' +
+        '  CombinedStream.call(this);\n' +
+        '\n' +
+        '  options = options || {}; // eslint-disable-line no-param-reassign\n' +
+        '  for (var option in options) { // eslint-disable-line no-restricted-syntax\n' +
+        '    this[option] = options[option];\n' +
+        '  }\n' +
+        '}',
+      Blob: '[function] class Blob {\n' +
+        '  /**\n' +
+        '   * @typedef {string|ArrayBuffer|ArrayBufferView|Blob} SourcePart\n' +
+        '   */\n' +
+        '\n' +
+        '  /**\n' +
+        '   * @param {SourcePart[]} [sources]\n' +
+        '   * @param {{\n' +
+        '   *   endings? : string,\n' +
+        '   *   type? : string,\n' +
+        '   * }} [options]\n' +
+        '   * @constructs {Blob}\n' +
+        '   */\n' +
+        '  constructor(sources = [], options) {\n' +
+        '    markTransferMode(this, true, false);\n' +
+        '\n' +
+        '    if (sources === null ||\n' +
+        "        typeof sources[SymbolIterator] !== 'function' ||\n" +
+        "        typeof sources === 'string') {\n" +
+        "      throw new ERR_INVALID_ARG_TYPE('sources', 'a sequence', sources);\n" +
+        '    }\n' +
+        "    validateDictionary(options, 'options');\n" +
+        '    let {\n' +
+        "      type = '',\n" +
+        "      endings = 'transparent',\n" +
+        '    } = options ?? kEmptyObject;\n' +
+        '\n' +
+        '    endings = `${endings}`;\n' +
+        "    if (endings !== 'transparent' && endings !== 'native')\n" +
+        "      throw new ERR_INVALID_ARG_VALUE('options.endings', endings);\n" +
+        '\n' +
+        '    let length = 0;\n' +
+        '    const sources_ = ArrayFrom(sources, (source) => {\n' +
+        '      const { 0: len, 1: src } = getSource(source, endings);\n' +
+        '      length += len;\n' +
+        '      return src;\n' +
+        '    });\n' +
+        '\n' +
+        '    if (length > kMaxLength)\n' +
+        '      throw new ERR_BUFFER_TOO_LARGE(kMaxLength);\n' +
+        '\n' +
+        '    this[kHandle] = _createBlob(sources_, length);\n' +
+        '    this[kLength] = length;\n' +
+        '\n' +
+        '    type = `${type}`;\n' +
+        '    this[kType] = RegExpPrototypeExec(disallowedTypeCharacters, type) !== null ?\n' +
+        "      '' : StringPrototypeToLowerCase(type);\n" +
+        '  }\n' +
+        '\n' +
+        '  [kInspect](depth, options) {\n' +
+        '    if (depth < 0)\n' +
+        '      return this;\n' +
+        '\n' +
+        '    const opts = {\n' +
+        '      ...options,\n' +
+        '      depth: options.depth == null ? null : options.depth - 1,\n' +
+        '    };\n' +
+        '\n' +
+        '    return `Blob ${inspect({\n' +
+        '      size: this.size,\n' +
+        '      type: this.type,\n' +
+        '    }, opts)}`;\n' +
+        '  }\n' +
+        '\n' +
+        '  [kClone]() {\n' +
+        '    if (this[kNotCloneable]) {\n' +
+        '      // We do not currently allow file-backed Blobs to be cloned or passed across\n' +
+        '      // worker threads.\n' +
+        "      throw new ERR_INVALID_STATE.TypeError('File-backed Blobs are not cloneable');\n" +
+        '    }\n' +
+        '    const handle = this[kHandle];\n' +
+        '    const type = this[kType];\n' +
+        '    const length = this[kLength];\n' +
+        '    return {\n' +
+        '      data: { handle, type, length },\n' +
+        "      deserializeInfo: 'internal/blob:Blob',\n" +
+        '    };\n' +
+        '  }\n' +
+        '\n' +
+        '  [kDeserialize]({ handle, type, length }) {\n' +
+        '    this[kHandle] = handle;\n' +
+        '    this[kType] = type;\n' +
+        '    this[kLength] = length;\n' +
+        '  }\n' +
+        '\n' +
+        '  /**\n' +
+        '   * @readonly\n' +
+        '   * @type {string}\n' +
+        '   */\n' +
+        '  get type() {\n' +
+        '    if (!isBlob(this))\n' +
+        "      throw new ERR_INVALID_THIS('Blob');\n" +
+        '    return this[kType];\n' +
+        '  }\n' +
+        '\n' +
+        '  /**\n' +
+        '   * @readonly\n' +
+        '   * @type {number}\n' +
+        '   */\n' +
+        '  get size() {\n' +
+        '    if (!isBlob(this))\n' +
+        "      throw new ERR_INVALID_THIS('Blob');\n" +
+        '    return this[kLength];\n' +
+        '  }\n' +
+        '\n' +
+        '  /**\n' +
+        '   * @param {number} [start]\n' +
+        '   * @param {number} [end]\n' +
+        '   * @param {string} [contentType]\n' +
+        '   * @returns {Blob}\n' +
+        '   */\n' +
+        "  slice(start = 0, end = this[kLength], contentType = '') {\n" +
+        '    if (!isBlob(this))\n' +
+        "      throw new ERR_INVALID_THIS('Blob');\n" +
+        '\n' +
+        '    // Coerce values to int\n' +
+        '    const opts = { __proto__: null, signed: true };\n' +
+        "    start = convertToInt('start', start, 64, opts);\n" +
+        "    end = convertToInt('end', end, 64, opts);\n" +
+        '\n' +
+        '    if (start < 0) {\n' +
+        '      start = MathMax(this[kLength] + start, 0);\n' +
+        '    } else {\n' +
+        '      start = MathMin(start, this[kLength]);\n' +
+        '    }\n' +
+        '\n' +
+        '    if (end < 0) {\n' +
+        '      end = MathMax(this[kLength] + end, 0);\n' +
+        '    } else {\n' +
+        '      end = MathMin(end, this[kLength]);\n' +
+        '    }\n' +
+        '\n' +
+        '    contentType = `${contentType}`;\n' +
+        '    if (RegExpPrototypeExec(disallowedTypeCharacters, contentType) !== null) {\n' +
+        "      contentType = '';\n" +
+        '    } else {\n' +
+        '      contentType = StringPrototypeToLowerCase(contentType);\n' +
+        '    }\n' +
+        '\n' +
+        '    const span = MathMax(end - start, 0);\n' +
+        '\n' +
+        '    return createBlob(\n' +
+        '      this[kHandle].slice(start, start + span),\n' +
+        '      span,\n' +
+        '      contentType);\n' +
+        '  }\n' +
+        '\n' +
+        '  /**\n' +
+        '   * @returns {Promise<ArrayBuffer>}\n' +
+        '   */\n' +
+        '  arrayBuffer() {\n' +
+        '    if (!isBlob(this))\n' +
+        "      return PromiseReject(new ERR_INVALID_THIS('Blob'));\n" +
+        '\n' +
+        '    return arrayBuffer(this);\n' +
+        '  }\n' +
+        '\n' +
+        '  /**\n' +
+        '   * @returns {Promise<string>}\n' +
+        '   */\n' +
+        '  text() {\n' +
+        '    if (!isBlob(this))\n' +
+        "      return PromiseReject(new ERR_INVALID_THIS('Blob'));\n" +
+        '\n' +
+        '    dec ??= new TextDecoder();\n' +
+        '\n' +
+        '    return PromisePrototypeThen(\n' +
+        '      arrayBuffer(this),\n' +
+        '      (buffer) => dec.decode(buffer));\n' +
+        '  }\n' +
+        '\n' +
+        '  /**\n' +
+        '   * @returns {Promise<Uint8Array>}\n' +
+        '   */\n' +
+        '  bytes() {\n' +
+        '    if (!isBlob(this))\n' +
+        "      return PromiseReject(new ERR_INVALID_THIS('Blob'));\n" +
+        '\n' +
+        '    return PromisePrototypeThen(\n' +
+        '      arrayBuffer(this),\n' +
+        '      (buffer) => new Uint8Array(buffer));\n' +
+        '  }\n' +
+        '\n' +
+        '  /**\n' +
+        '   * @returns {ReadableStream}\n' +
+        '   */\n' +
+        '  stream() {\n' +
+        '    if (!isBlob(this))\n' +
+        "      throw new ERR_INVALID_THIS('Blob');\n" +
+        '\n' +
+        '    const reader = this[kHandle].getReader();\n' +
+        '    return new lazyReadableStream({\n' +
+        "      type: 'bytes',\n" +
+        '      start(c) {\n' +
+        '        // There really should only be one read at a time so using an\n' +
+        '        // array here is purely defensive.\n' +
+        '        this.pendingPulls = [];\n' +
+        '      },\n' +
+        '      pull(c) {\n' +
+        '        const { promise, resolve, reject } = PromiseWithResolvers();\n' +
+        '        this.pendingPulls.push({ resolve, reject });\n' +
+        '        const readNext = () => {\n' +
+        '          reader.pull((status, buffer) => {\n' +
+        '            // If pendingPulls is empty here, the stream had to have\n' +
+        "            // been canceled, and we don't really care about the result.\n" +
+        '            // We can simply exit.\n' +
+        '            if (this.pendingPulls.length === 0) {\n' +
+        '              return;\n' +
+        '            }\n' +
+        '            if (status === 0) {\n' +
+        '              // EOS\n' +
+        '              c.close();\n' +
+        '              // This is to signal the end for byob readers\n' +
+        '              // see https://streams.spec.whatwg.org/#example-rbs-pull\n' +
+        '              c.byobRequest?.respond(0);\n' +
+        '              const pending = this.pendingPulls.shift();\n' +
+        '              pending.resolve();\n' +
+        '              return;\n' +
+        '            } else if (status < 0) {\n' +
+        '              // The read could fail for many different reasons when reading\n' +
+        '              // from a non-memory resident blob part (e.g. file-backed blob).\n' +
+        '              // The error details the system error code.\n' +
+        "              const error = lazyDOMException('The blob could not be read', 'NotReadableError');\n" +
+        '              const pending = this.pendingPulls.shift();\n' +
+        '              c.error(error);\n' +
+        '              pending.reject(error);\n' +
+        '              return;\n' +
+        '            }\n' +
+        '            // ReadableByteStreamController.enqueue errors if we submit a 0-length\n' +
+        '            // buffer. We need to check for that here.\n' +
+        '            if (buffer !== undefined && buffer.byteLength !== 0) {\n' +
+        '              c.enqueue(new Uint8Array(buffer));\n' +
+        '            }\n' +
+        '            // We keep reading until we either reach EOS, some error, or we\n' +
+        '            // hit the flow rate of the stream (c.desiredSize).\n' +
+        '            queueMicrotask(() => {\n' +
+        '              if (c.desiredSize < 0) {\n' +
+        '                // A manual backpressure check.\n' +
+        '                if (this.pendingPulls.length !== 0) {\n' +
+        '                  // A case of waiting pull finished (= not yet canceled)\n' +
+        '                  const pending = this.pendingPulls.shift();\n' +
+        '                  pending.resolve();\n' +
+        '                }\n' +
+        '                return;\n' +
+        '              }\n' +
+        '              readNext();\n' +
+        '            });\n' +
+        '          });\n' +
+        '        };\n' +
+        '        readNext();\n' +
+        '        return promise;\n' +
+        '      },\n' +
+        '      cancel(reason) {\n' +
+        '        // Reject any currently pending pulls here.\n' +
+        '        for (const pending of this.pendingPulls) {\n' +
+        '          pending.reject(reason);\n' +
+        '        }\n' +
+        '        this.pendingPulls = [];\n' +
+        '      },\n' +
+        '    // We set the highWaterMark to 0 because we do not want the stream to\n' +
+        '    // start reading immediately on creation. We want it to wait until read\n' +
+        '    // is called.\n' +
+        '    }, new CountQueuingStrategy({ highWaterMark: 0 }));\n' +
+        '  }\n' +
+        '}'
+    },
+    validateStatus: '[function] function validateStatus(status) {\n' +
+      '    return status >= 200 && status < 300;\n' +
+      '  }',
+    headers: {
+      Accept: 'application/json, text/plain, */*',
+      'User-Agent': 'axios/1.12.2',
+      'Accept-Encoding': 'gzip, compress, deflate, br'
+    },
+    responseType: 'arraybuffer',
+    method: 'get',
+    url: 'https://github.com/hydralauncher/hydra-common-redist/raw/refs/heads/main/dotNetFx40_Full_setup.exe',
+    allowAbsoluteUrls: true
+  },
+  code: 'ETIMEDOUT'
+}
+[2025-12-27 12:53:20.503] [error] (main)         Failed to fetch Decky release info: {
+  message: 'Error',
+  name: 'AggregateError',
+  stack: 'AggregateError: Error\n' +
+    '    at AxiosError.from (file:///opt/Hydra/resources/app.asar/node_modules/axios/lib/core/AxiosError.js:96:14)\n' +
+    '    at RedirectableRequest.handleRequestError (file:///opt/Hydra/resources/app.asar/node_modules/axios/lib/adapters/http.js:638:25)\n' +
+    '    at RedirectableRequest.emit (node:events:519:28)\n' +
+    '    at eventHandlers.<computed> (/opt/Hydra/resources/app.asar/node_modules/follow-redirects/index.js:49:24)\n' +
+    '    at ClientRequest.emit (node:events:519:28)\n' +
+    '    at emitErrorEvent (node:_http_client:105:11)\n' +
+    '    at TLSSocket.socketErrorListener (node:_http_client:518:5)\n' +
+    '    at TLSSocket.emit (node:events:519:28)\n' +
+    '    at emitErrorNT (node:internal/streams/destroy:170:8)\n' +
+    '    at emitErrorCloseNT (node:internal/streams/destroy:129:3)\n' +
+    '    at Axios.request (file:///opt/Hydra/resources/app.asar/node_modules/axios/lib/core/Axios.js:45:41)\n' +
+    '    at processTicksAndRejections (node:internal/process/task_queues:105:5)\n' +
+    '    at runNextTicks (node:internal/process/task_queues:69:3)\n' +
+    '    at listOnTimeout (node:internal/timers:549:9)\n' +
+    '    at process.processTimers (node:internal/timers:523:7)\n' +
+    '    at async getHydraDeckyPluginInfo (file:///opt/Hydra/resources/app.asar/out/main/index-DE9Ugvq-.js:1509:33)\n' +
+    '    at async Session.<anonymous> (node:electron/js2c/browser_init:2:107073)',
+  config: {
+    transitional: {
+      silentJSONParsing: true,
+      forcedJSONParsing: true,
+      clarifyTimeoutError: false
+    },
+    adapter: [ 'xhr', 'http', 'fetch' ],
+    transformRequest: [
+      '[function] function transformRequest(data, headers) {\n' +
+        "    const contentType = headers.getContentType() || '';\n" +
+        "    const hasJSONContentType = contentType.indexOf('application/json') > -1;\n" +
+        '    const isObjectPayload = utils.isObject(data);\n' +
+        '\n' +
+        '    if (isObjectPayload && utils.isHTMLForm(data)) {\n' +
+        '      data = new FormData(data);\n' +
+        '    }\n' +
+        '\n' +
+        '    const isFormData = utils.isFormData(data);\n' +
+        '\n' +
+        '    if (isFormData) {\n' +
+        '      return hasJSONContentType ? JSON.stringify(formDataToJSON(data)) : data;\n' +
+        '    }\n' +
+        '\n' +
+        '    if (utils.isArrayBuffer(data) ||\n' +
+        '      utils.isBuffer(data) ||\n' +
+        '      utils.isStream(data) ||\n' +
+        '      utils.isFile(data) ||\n' +
+        '      utils.isBlob(data) ||\n' +
+        '      utils.isReadableStream(data)\n' +
+        '    ) {\n' +
+        '      return data;\n' +
+        '    }\n' +
+        '    if (utils.isArrayBufferView(data)) {\n' +
+        '      return data.buffer;\n' +
+        '    }\n' +
+        '    if (utils.isURLSearchParams(data)) {\n' +
+        "      headers.setContentType('application/x-www-form-urlencoded;charset=utf-8', false);\n" +
+        '      return data.toString();\n' +
+        '    }\n' +
+        '\n' +
+        '    let isFileList;\n' +
+        '\n' +
+        '    if (isObjectPayload) {\n' +
+        "      if (contentType.indexOf('application/x-www-form-urlencoded') > -1) {\n" +
+        '        return toURLEncodedForm(data, this.formSerializer).toString();\n' +
+        '      }\n' +
+        '\n' +
+        "      if ((isFileList = utils.isFileList(data)) || contentType.indexOf('multipart/form-data') > -1) {\n" +
+        '        const _FormData = this.env && this.env.FormData;\n' +
+        '\n' +
+        '        return toFormData(\n' +
+        "          isFileList ? {'files[]': data} : data,\n" +
+        '          _FormData && new _FormData(),\n' +
+        '          this.formSerializer\n' +
+        '        );\n' +
+        '      }\n' +
+        '    }\n' +
+        '\n' +
+        '    if (isObjectPayload || hasJSONContentType ) {\n' +
+        "      headers.setContentType('application/json', false);\n" +
+        '      return stringifySafely(data);\n' +
+        '    }\n' +
+        '\n' +
+        '    return data;\n' +
+        '  }'
+    ],
+    transformResponse: [
+      '[function] function transformResponse(data) {\n' +
+        '    const transitional = this.transitional || defaults.transitional;\n' +
+        '    const forcedJSONParsing = transitional && transitional.forcedJSONParsing;\n' +
+        "    const JSONRequested = this.responseType === 'json';\n" +
+        '\n' +
+        '    if (utils.isResponse(data) || utils.isReadableStream(data)) {\n' +
+        '      return data;\n' +
+        '    }\n' +
+        '\n' +
+        '    if (data && utils.isString(data) && ((forcedJSONParsing && !this.responseType) || JSONRequested)) {\n' +
+        '      const silentJSONParsing = transitional && transitional.silentJSONParsing;\n' +
+        '      const strictJSONParsing = !silentJSONParsing && JSONRequested;\n' +
+        '\n' +
+        '      try {\n' +
+        '        return JSON.parse(data, this.parseReviver);\n' +
+        '      } catch (e) {\n' +
+        '        if (strictJSONParsing) {\n' +
+        "          if (e.name === 'SyntaxError') {\n" +
+        '            throw AxiosError.from(e, AxiosError.ERR_BAD_RESPONSE, this, null, this.response);\n' +
+        '          }\n' +
+        '          throw e;\n' +
+        '        }\n' +
+        '      }\n' +
+        '    }\n' +
+        '\n' +
+        '    return data;\n' +
+        '  }'
+    ],
+    timeout: 0,
+    xsrfCookieName: 'XSRF-TOKEN',
+    xsrfHeaderName: 'X-XSRF-TOKEN',
+    maxContentLength: -1,
+    maxBodyLength: -1,
+    env: {
+      FormData: '[function] function FormData(options) {\n' +
+        '  if (!(this instanceof FormData)) {\n' +
+        '    return new FormData(options);\n' +
+        '  }\n' +
+        '\n' +
+        '  this._overheadLength = 0;\n' +
+        '  this._valueLength = 0;\n' +
+        '  this._valuesToMeasure = [];\n' +
+        '\n' +
+        '  CombinedStream.call(this);\n' +
+        '\n' +
+        '  options = options || {}; // eslint-disable-line no-param-reassign\n' +
+        '  for (var option in options) { // eslint-disable-line no-restricted-syntax\n' +
+        '    this[option] = options[option];\n' +
+        '  }\n' +
+        '}',
+      Blob: '[function] class Blob {\n' +
+        '  /**\n' +
+        '   * @typedef {string|ArrayBuffer|ArrayBufferView|Blob} SourcePart\n' +
+        '   */\n' +
+        '\n' +
+        '  /**\n' +
+        '   * @param {SourcePart[]} [sources]\n' +
+        '   * @param {{\n' +
+        '   *   endings? : string,\n' +
+        '   *   type? : string,\n' +
+        '   * }} [options]\n' +
+        '   * @constructs {Blob}\n' +
+        '   */\n' +
+        '  constructor(sources = [], options) {\n' +
+        '    markTransferMode(this, true, false);\n' +
+        '\n' +
+        '    if (sources === null ||\n' +
+        "        typeof sources[SymbolIterator] !== 'function' ||\n" +
+        "        typeof sources === 'string') {\n" +
+        "      throw new ERR_INVALID_ARG_TYPE('sources', 'a sequence', sources);\n" +
+        '    }\n' +
+        "    validateDictionary(options, 'options');\n" +
+        '    let {\n' +
+        "      type = '',\n" +
+        "      endings = 'transparent',\n" +
+        '    } = options ?? kEmptyObject;\n' +
+        '\n' +
+        '    endings = `${endings}`;\n' +
+        "    if (endings !== 'transparent' && endings !== 'native')\n" +
+        "      throw new ERR_INVALID_ARG_VALUE('options.endings', endings);\n" +
+        '\n' +
+        '    let length = 0;\n' +
+        '    const sources_ = ArrayFrom(sources, (source) => {\n' +
+        '      const { 0: len, 1: src } = getSource(source, endings);\n' +
+        '      length += len;\n' +
+        '      return src;\n' +
+        '    });\n' +
+        '\n' +
+        '    if (length > kMaxLength)\n' +
+        '      throw new ERR_BUFFER_TOO_LARGE(kMaxLength);\n' +
+        '\n' +
+        '    this[kHandle] = _createBlob(sources_, length);\n' +
+        '    this[kLength] = length;\n' +
+        '\n' +
+        '    type = `${type}`;\n' +
+        '    this[kType] = RegExpPrototypeExec(disallowedTypeCharacters, type) !== null ?\n' +
+        "      '' : StringPrototypeToLowerCase(type);\n" +
+        '  }\n' +
+        '\n' +
+        '  [kInspect](depth, options) {\n' +
+        '    if (depth < 0)\n' +
+        '      return this;\n' +
+        '\n' +
+        '    const opts = {\n' +
+        '      ...options,\n' +
+        '      depth: options.depth == null ? null : options.depth - 1,\n' +
+        '    };\n' +
+        '\n' +
+        '    return `Blob ${inspect({\n' +
+        '      size: this.size,\n' +
+        '      type: this.type,\n' +
+        '    }, opts)}`;\n' +
+        '  }\n' +
+        '\n' +
+        '  [kClone]() {\n' +
+        '    if (this[kNotCloneable]) {\n' +
+        '      // We do not currently allow file-backed Blobs to be cloned or passed across\n' +
+        '      // worker threads.\n' +
+        "      throw new ERR_INVALID_STATE.TypeError('File-backed Blobs are not cloneable');\n" +
+        '    }\n' +
+        '    const handle = this[kHandle];\n' +
+        '    const type = this[kType];\n' +
+        '    const length = this[kLength];\n' +
+        '    return {\n' +
+        '      data: { handle, type, length },\n' +
+        "      deserializeInfo: 'internal/blob:Blob',\n" +
+        '    };\n' +
+        '  }\n' +
+        '\n' +
+        '  [kDeserialize]({ handle, type, length }) {\n' +
+        '    this[kHandle] = handle;\n' +
+        '    this[kType] = type;\n' +
+        '    this[kLength] = length;\n' +
+        '  }\n' +
+        '\n' +
+        '  /**\n' +
+        '   * @readonly\n' +
+        '   * @type {string}\n' +
+        '   */\n' +
+        '  get type() {\n' +
+        '    if (!isBlob(this))\n' +
+        "      throw new ERR_INVALID_THIS('Blob');\n" +
+        '    return this[kType];\n' +
+        '  }\n' +
+        '\n' +
+        '  /**\n' +
+        '   * @readonly\n' +
+        '   * @type {number}\n' +
+        '   */\n' +
+        '  get size() {\n' +
+        '    if (!isBlob(this))\n' +
+        "      throw new ERR_INVALID_THIS('Blob');\n" +
+        '    return this[kLength];\n' +
+        '  }\n' +
+        '\n' +
+        '  /**\n' +
+        '   * @param {number} [start]\n' +
+        '   * @param {number} [end]\n' +
+        '   * @param {string} [contentType]\n' +
+        '   * @returns {Blob}\n' +
+        '   */\n' +
+        "  slice(start = 0, end = this[kLength], contentType = '') {\n" +
+        '    if (!isBlob(this))\n' +
+        "      throw new ERR_INVALID_THIS('Blob');\n" +
+        '\n' +
+        '    // Coerce values to int\n' +
+        '    const opts = { __proto__: null, signed: true };\n' +
+        "    start = convertToInt('start', start, 64, opts);\n" +
+        "    end = convertToInt('end', end, 64, opts);\n" +
+        '\n' +
+        '    if (start < 0) {\n' +
+        '      start = MathMax(this[kLength] + start, 0);\n' +
+        '    } else {\n' +
+        '      start = MathMin(start, this[kLength]);\n' +
+        '    }\n' +
+        '\n' +
+        '    if (end < 0) {\n' +
+        '      end = MathMax(this[kLength] + end, 0);\n' +
+        '    } else {\n' +
+        '      end = MathMin(end, this[kLength]);\n' +
+        '    }\n' +
+        '\n' +
+        '    contentType = `${contentType}`;\n' +
+        '    if (RegExpPrototypeExec(disallowedTypeCharacters, contentType) !== null) {\n' +
+        "      contentType = '';\n" +
+        '    } else {\n' +
+        '      contentType = StringPrototypeToLowerCase(contentType);\n' +
+        '    }\n' +
+        '\n' +
+        '    const span = MathMax(end - start, 0);\n' +
+        '\n' +
+        '    return createBlob(\n' +
+        '      this[kHandle].slice(start, start + span),\n' +
+        '      span,\n' +
+        '      contentType);\n' +
+        '  }\n' +
+        '\n' +
+        '  /**\n' +
+        '   * @returns {Promise<ArrayBuffer>}\n' +
+        '   */\n' +
+        '  arrayBuffer() {\n' +
+        '    if (!isBlob(this))\n' +
+        "      return PromiseReject(new ERR_INVALID_THIS('Blob'));\n" +
+        '\n' +
+        '    return arrayBuffer(this);\n' +
+        '  }\n' +
+        '\n' +
+        '  /**\n' +
+        '   * @returns {Promise<string>}\n' +
+        '   */\n' +
+        '  text() {\n' +
+        '    if (!isBlob(this))\n' +
+        "      return PromiseReject(new ERR_INVALID_THIS('Blob'));\n" +
+        '\n' +
+        '    dec ??= new TextDecoder();\n' +
+        '\n' +
+        '    return PromisePrototypeThen(\n' +
+        '      arrayBuffer(this),\n' +
+        '      (buffer) => dec.decode(buffer));\n' +
+        '  }\n' +
+        '\n' +
+        '  /**\n' +
+        '   * @returns {Promise<Uint8Array>}\n' +
+        '   */\n' +
+        '  bytes() {\n' +
+        '    if (!isBlob(this))\n' +
+        "      return PromiseReject(new ERR_INVALID_THIS('Blob'));\n" +
+        '\n' +
+        '    return PromisePrototypeThen(\n' +
+        '      arrayBuffer(this),\n' +
+        '      (buffer) => new Uint8Array(buffer));\n' +
+        '  }\n' +
+        '\n' +
+        '  /**\n' +
+        '   * @returns {ReadableStream}\n' +
+        '   */\n' +
+        '  stream() {\n' +
+        '    if (!isBlob(this))\n' +
+        "      throw new ERR_INVALID_THIS('Blob');\n" +
+        '\n' +
+        '    const reader = this[kHandle].getReader();\n' +
+        '    return new lazyReadableStream({\n' +
+        "      type: 'bytes',\n" +
+        '      start(c) {\n' +
+        '        // There really should only be one read at a time so using an\n' +
+        '        // array here is purely defensive.\n' +
+        '        this.pendingPulls = [];\n' +
+        '      },\n' +
+        '      pull(c) {\n' +
+        '        const { promise, resolve, reject } = PromiseWithResolvers();\n' +
+        '        this.pendingPulls.push({ resolve, reject });\n' +
+        '        const readNext = () => {\n' +
+        '          reader.pull((status, buffer) => {\n' +
+        '            // If pendingPulls is empty here, the stream had to have\n' +
+        "            // been canceled, and we don't really care about the result.\n" +
+        '            // We can simply exit.\n' +
+        '            if (this.pendingPulls.length === 0) {\n' +
+        '              return;\n' +
+        '            }\n' +
+        '            if (status === 0) {\n' +
+        '              // EOS\n' +
+        '              c.close();\n' +
+        '              // This is to signal the end for byob readers\n' +
+        '              // see https://streams.spec.whatwg.org/#example-rbs-pull\n' +
+        '              c.byobRequest?.respond(0);\n' +
+        '              const pending = this.pendingPulls.shift();\n' +
+        '              pending.resolve();\n' +
+        '              return;\n' +
+        '            } else if (status < 0) {\n' +
+        '              // The read could fail for many different reasons when reading\n' +
+        '              // from a non-memory resident blob part (e.g. file-backed blob).\n' +
+        '              // The error details the system error code.\n' +
+        "              const error = lazyDOMException('The blob could not be read', 'NotReadableError');\n" +
+        '              const pending = this.pendingPulls.shift();\n' +
+        '              c.error(error);\n' +
+        '              pending.reject(error);\n' +
+        '              return;\n' +
+        '            }\n' +
+        '            // ReadableByteStreamController.enqueue errors if we submit a 0-length\n' +
+        '            // buffer. We need to check for that here.\n' +
+        '            if (buffer !== undefined && buffer.byteLength !== 0) {\n' +
+        '              c.enqueue(new Uint8Array(buffer));\n' +
+        '            }\n' +
+        '            // We keep reading until we either reach EOS, some error, or we\n' +
+        '            // hit the flow rate of the stream (c.desiredSize).\n' +
+        '            queueMicrotask(() => {\n' +
+        '              if (c.desiredSize < 0) {\n' +
+        '                // A manual backpressure check.\n' +
+        '                if (this.pendingPulls.length !== 0) {\n' +
+        '                  // A case of waiting pull finished (= not yet canceled)\n' +
+        '                  const pending = this.pendingPulls.shift();\n' +
+        '                  pending.resolve();\n' +
+        '                }\n' +
+        '                return;\n' +
+        '              }\n' +
+        '              readNext();\n' +
+        '            });\n' +
+        '          });\n' +
+        '        };\n' +
+        '        readNext();\n' +
+        '        return promise;\n' +
+        '      },\n' +
+        '      cancel(reason) {\n' +
+        '        // Reject any currently pending pulls here.\n' +
+        '        for (const pending of this.pendingPulls) {\n' +
+        '          pending.reject(reason);\n' +
+        '        }\n' +
+        '        this.pendingPulls = [];\n' +
+        '      },\n' +
+        '    // We set the highWaterMark to 0 because we do not want the stream to\n' +
+        '    // start reading immediately on creation. We want it to wait until read\n' +
+        '    // is called.\n' +
+        '    }, new CountQueuingStrategy({ highWaterMark: 0 }));\n' +
+        '  }\n' +
+        '}'
+    },
+    validateStatus: '[function] function validateStatus(status) {\n' +
+      '    return status >= 200 && status < 300;\n' +
+      '  }',
+    headers: {
+      Accept: 'application/json, text/plain, */*',
+      'User-Agent': 'Hydra Launcher v3.7.6',
+      Authorization: 'Bearer ',
+      'Accept-Encoding': 'gzip, compress, deflate, br'
+    },
+    baseURL: 'https://hydra-api-us-east-1.losbroxas.org',
+    params: {},
+    method: 'get',
+    url: '/decky/release',
+    allowAbsoluteUrls: true
+  },
+  code: 'ETIMEDOUT'
+}
+[2025-12-27 12:56:12.228] [error] (main)         Failed to connect WS: UserNotLoggedInError: user not logged in
+    at HydraApi.validateOptions (file:///opt/Hydra/resources/app.asar/out/main/index.js:5992:37)
+    at HydraApi.post (file:///opt/Hydra/resources/app.asar/out/main/index.js:6012:16)
+    at WSClient.connect (file:///opt/Hydra/resources/app.asar/out/main/index.js:5691:40)
+    at file:///opt/Hydra/resources/app.asar/out/main/index.js:30519:18
+    at async loadState (file:///opt/Hydra/resources/app.asar/out/main/index.js:30513:5)
+    at async file:///opt/Hydra/resources/app.asar/out/main/index.js:30624:5
+[2025-12-27 12:56:13.232] [error] (main)         Failed to connect WS: UserNotLoggedInError: user not logged in
+    at HydraApi.validateOptions (file:///opt/Hydra/resources/app.asar/out/main/index.js:5992:37)
+    at HydraApi.post (file:///opt/Hydra/resources/app.asar/out/main/index.js:6012:16)
+    at WSClient.connect (file:///opt/Hydra/resources/app.asar/out/main/index.js:5691:40)
+    at Timeout._onTimeout (file:///opt/Hydra/resources/app.asar/out/main/index.js:5739:20)
+    at listOnTimeout (node:internal/timers:588:17)
+    at process.processTimers (node:internal/timers:523:7)
+[2025-12-29 15:46:45.329] [error] (main)         Failed to connect WS: UserNotLoggedInError: user not logged in
+    at HydraApi.validateOptions (file:///opt/Hydra/resources/app.asar/out/main/index.js:5992:37)
+    at HydraApi.post (file:///opt/Hydra/resources/app.asar/out/main/index.js:6012:16)
+    at WSClient.connect (file:///opt/Hydra/resources/app.asar/out/main/index.js:5691:40)
+    at file:///opt/Hydra/resources/app.asar/out/main/index.js:30519:18
+    at async loadState (file:///opt/Hydra/resources/app.asar/out/main/index.js:30513:5)
+    at async file:///opt/Hydra/resources/app.asar/out/main/index.js:30624:5
+[2025-12-29 15:46:46.333] [error] (main)         Failed to connect WS: UserNotLoggedInError: user not logged in
+    at HydraApi.validateOptions (file:///opt/Hydra/resources/app.asar/out/main/index.js:5992:37)
+    at HydraApi.post (file:///opt/Hydra/resources/app.asar/out/main/index.js:6012:16)
+    at WSClient.connect (file:///opt/Hydra/resources/app.asar/out/main/index.js:5691:40)
+    at Timeout._onTimeout (file:///opt/Hydra/resources/app.asar/out/main/index.js:5739:20)
+    at listOnTimeout (node:internal/timers:588:17)
+    at process.processTimers (node:internal/timers:523:7)
+[2025-12-29 16:21:18.607] [error] (main)         Failed to load from MAIN_VITE_LAUNCHER_SUBDOMAIN, falling back to local file: Error: ERR_FAILED (-2) loading 'https://release-v3-7-6.hydra-eqi.pages.dev#/'
+    at rejectAndCleanup (node:electron/js2c/browser_init:2:79773)
+    at finishListener (node:electron/js2c/browser_init:2:79935)
+    at WebContents.stopLoadingListener (node:electron/js2c/browser_init:2:80322)
+    at WebContents.emit (node:events:519:28)
+[2025-12-29 16:39:40.681] [error] (main)         Failed to connect WS: UserNotLoggedInError: user not logged in
+    at HydraApi.validateOptions (file:///opt/Hydra/resources/app.asar/out/main/index.js:5992:37)
+    at HydraApi.post (file:///opt/Hydra/resources/app.asar/out/main/index.js:6012:16)
+    at WSClient.connect (file:///opt/Hydra/resources/app.asar/out/main/index.js:5691:40)
+    at file:///opt/Hydra/resources/app.asar/out/main/index.js:30519:18
+    at async loadState (file:///opt/Hydra/resources/app.asar/out/main/index.js:30513:5)
+    at async file:///opt/Hydra/resources/app.asar/out/main/index.js:30624:5
+[2025-12-29 16:39:41.686] [error] (main)         Failed to connect WS: UserNotLoggedInError: user not logged in
+    at HydraApi.validateOptions (file:///opt/Hydra/resources/app.asar/out/main/index.js:5992:37)
+    at HydraApi.post (file:///opt/Hydra/resources/app.asar/out/main/index.js:6012:16)
+    at WSClient.connect (file:///opt/Hydra/resources/app.asar/out/main/index.js:5691:40)
+    at Timeout._onTimeout (file:///opt/Hydra/resources/app.asar/out/main/index.js:5739:20)
+    at listOnTimeout (node:internal/timers:588:17)
+    at process.processTimers (node:internal/timers:523:7)
+[2025-12-29 16:39:49.162] [error] (main)         Failed to fetch Decky release info: {
+  message: 'Error',
+  name: 'AggregateError',
+  stack: 'AggregateError: Error\n' +
+    '    at AxiosError.from (file:///opt/Hydra/resources/app.asar/node_modules/axios/lib/core/AxiosError.js:96:14)\n' +
+    '    at RedirectableRequest.handleRequestError (file:///opt/Hydra/resources/app.asar/node_modules/axios/lib/adapters/http.js:638:25)\n' +
+    '    at RedirectableRequest.emit (node:events:519:28)\n' +
+    '    at eventHandlers.<computed> (/opt/Hydra/resources/app.asar/node_modules/follow-redirects/index.js:49:24)\n' +
+    '    at ClientRequest.emit (node:events:519:28)\n' +
+    '    at emitErrorEvent (node:_http_client:105:11)\n' +
+    '    at TLSSocket.socketErrorListener (node:_http_client:518:5)\n' +
+    '    at TLSSocket.emit (node:events:519:28)\n' +
+    '    at emitErrorNT (node:internal/streams/destroy:170:8)\n' +
+    '    at emitErrorCloseNT (node:internal/streams/destroy:129:3)\n' +
+    '    at Axios.request (file:///opt/Hydra/resources/app.asar/node_modules/axios/lib/core/Axios.js:45:41)\n' +
+    '    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)\n' +
+    '    at async getHydraDeckyPluginInfo (file:///opt/Hydra/resources/app.asar/out/main/index-DE9Ugvq-.js:1509:33)\n' +
+    '    at async Session.<anonymous> (node:electron/js2c/browser_init:2:107073)',
+  config: {
+    transitional: {
+      silentJSONParsing: true,
+      forcedJSONParsing: true,
+      clarifyTimeoutError: false
+    },
+    adapter: [ 'xhr', 'http', 'fetch' ],
+    transformRequest: [
+      '[function] function transformRequest(data, headers) {\n' +
+        "    const contentType = headers.getContentType() || '';\n" +
+        "    const hasJSONContentType = contentType.indexOf('application/json') > -1;\n" +
+        '    const isObjectPayload = utils.isObject(data);\n' +
+        '\n' +
+        '    if (isObjectPayload && utils.isHTMLForm(data)) {\n' +
+        '      data = new FormData(data);\n' +
+        '    }\n' +
+        '\n' +
+        '    const isFormData = utils.isFormData(data);\n' +
+        '\n' +
+        '    if (isFormData) {\n' +
+        '      return hasJSONContentType ? JSON.stringify(formDataToJSON(data)) : data;\n' +
+        '    }\n' +
+        '\n' +
+        '    if (utils.isArrayBuffer(data) ||\n' +
+        '      utils.isBuffer(data) ||\n' +
+        '      utils.isStream(data) ||\n' +
+        '      utils.isFile(data) ||\n' +
+        '      utils.isBlob(data) ||\n' +
+        '      utils.isReadableStream(data)\n' +
+        '    ) {\n' +
+        '      return data;\n' +
+        '    }\n' +
+        '    if (utils.isArrayBufferView(data)) {\n' +
+        '      return data.buffer;\n' +
+        '    }\n' +
+        '    if (utils.isURLSearchParams(data)) {\n' +
+        "      headers.setContentType('application/x-www-form-urlencoded;charset=utf-8', false);\n" +
+        '      return data.toString();\n' +
+        '    }\n' +
+        '\n' +
+        '    let isFileList;\n' +
+        '\n' +
+        '    if (isObjectPayload) {\n' +
+        "      if (contentType.indexOf('application/x-www-form-urlencoded') > -1) {\n" +
+        '        return toURLEncodedForm(data, this.formSerializer).toString();\n' +
+        '      }\n' +
+        '\n' +
+        "      if ((isFileList = utils.isFileList(data)) || contentType.indexOf('multipart/form-data') > -1) {\n" +
+        '        const _FormData = this.env && this.env.FormData;\n' +
+        '\n' +
+        '        return toFormData(\n' +
+        "          isFileList ? {'files[]': data} : data,\n" +
+        '          _FormData && new _FormData(),\n' +
+        '          this.formSerializer\n' +
+        '        );\n' +
+        '      }\n' +
+        '    }\n' +
+        '\n' +
+        '    if (isObjectPayload || hasJSONContentType ) {\n' +
+        "      headers.setContentType('application/json', false);\n" +
+        '      return stringifySafely(data);\n' +
+        '    }\n' +
+        '\n' +
+        '    return data;\n' +
+        '  }'
+    ],
+    transformResponse: [
+      '[function] function transformResponse(data) {\n' +
+        '    const transitional = this.transitional || defaults.transitional;\n' +
+        '    const forcedJSONParsing = transitional && transitional.forcedJSONParsing;\n' +
+        "    const JSONRequested = this.responseType === 'json';\n" +
+        '\n' +
+        '    if (utils.isResponse(data) || utils.isReadableStream(data)) {\n' +
+        '      return data;\n' +
+        '    }\n' +
+        '\n' +
+        '    if (data && utils.isString(data) && ((forcedJSONParsing && !this.responseType) || JSONRequested)) {\n' +
+        '      const silentJSONParsing = transitional && transitional.silentJSONParsing;\n' +
+        '      const strictJSONParsing = !silentJSONParsing && JSONRequested;\n' +
+        '\n' +
+        '      try {\n' +
+        '        return JSON.parse(data, this.parseReviver);\n' +
+        '      } catch (e) {\n' +
+        '        if (strictJSONParsing) {\n' +
+        "          if (e.name === 'SyntaxError') {\n" +
+        '            throw AxiosError.from(e, AxiosError.ERR_BAD_RESPONSE, this, null, this.response);\n' +
+        '          }\n' +
+        '          throw e;\n' +
+        '        }\n' +
+        '      }\n' +
+        '    }\n' +
+        '\n' +
+        '    return data;\n' +
+        '  }'
+    ],
+    timeout: 0,
+    xsrfCookieName: 'XSRF-TOKEN',
+    xsrfHeaderName: 'X-XSRF-TOKEN',
+    maxContentLength: -1,
+    maxBodyLength: -1,
+    env: {
+      FormData: '[function] function FormData(options) {\n' +
+        '  if (!(this instanceof FormData)) {\n' +
+        '    return new FormData(options);\n' +
+        '  }\n' +
+        '\n' +
+        '  this._overheadLength = 0;\n' +
+        '  this._valueLength = 0;\n' +
+        '  this._valuesToMeasure = [];\n' +
+        '\n' +
+        '  CombinedStream.call(this);\n' +
+        '\n' +
+        '  options = options || {}; // eslint-disable-line no-param-reassign\n' +
+        '  for (var option in options) { // eslint-disable-line no-restricted-syntax\n' +
+        '    this[option] = options[option];\n' +
+        '  }\n' +
+        '}',
+      Blob: '[function] class Blob {\n' +
+        '  /**\n' +
+        '   * @typedef {string|ArrayBuffer|ArrayBufferView|Blob} SourcePart\n' +
+        '   */\n' +
+        '\n' +
+        '  /**\n' +
+        '   * @param {SourcePart[]} [sources]\n' +
+        '   * @param {{\n' +
+        '   *   endings? : string,\n' +
+        '   *   type? : string,\n' +
+        '   * }} [options]\n' +
+        '   * @constructs {Blob}\n' +
+        '   */\n' +
+        '  constructor(sources = [], options) {\n' +
+        '    markTransferMode(this, true, false);\n' +
+        '\n' +
+        '    if (sources === null ||\n' +
+        "        typeof sources[SymbolIterator] !== 'function' ||\n" +
+        "        typeof sources === 'string') {\n" +
+        "      throw new ERR_INVALID_ARG_TYPE('sources', 'a sequence', sources);\n" +
+        '    }\n' +
+        "    validateDictionary(options, 'options');\n" +
+        '    let {\n' +
+        "      type = '',\n" +
+        "      endings = 'transparent',\n" +
+        '    } = options ?? kEmptyObject;\n' +
+        '\n' +
+        '    endings = `${endings}`;\n' +
+        "    if (endings !== 'transparent' && endings !== 'native')\n" +
+        "      throw new ERR_INVALID_ARG_VALUE('options.endings', endings);\n" +
+        '\n' +
+        '    let length = 0;\n' +
+        '    const sources_ = ArrayFrom(sources, (source) => {\n' +
+        '      const { 0: len, 1: src } = getSource(source, endings);\n' +
+        '      length += len;\n' +
+        '      return src;\n' +
+        '    });\n' +
+        '\n' +
+        '    if (length > kMaxLength)\n' +
+        '      throw new ERR_BUFFER_TOO_LARGE(kMaxLength);\n' +
+        '\n' +
+        '    this[kHandle] = _createBlob(sources_, length);\n' +
+        '    this[kLength] = length;\n' +
+        '\n' +
+        '    type = `${type}`;\n' +
+        '    this[kType] = RegExpPrototypeExec(disallowedTypeCharacters, type) !== null ?\n' +
+        "      '' : StringPrototypeToLowerCase(type);\n" +
+        '  }\n' +
+        '\n' +
+        '  [kInspect](depth, options) {\n' +
+        '    if (depth < 0)\n' +
+        '      return this;\n' +
+        '\n' +
+        '    const opts = {\n' +
+        '      ...options,\n' +
+        '      depth: options.depth == null ? null : options.depth - 1,\n' +
+        '    };\n' +
+        '\n' +
+        '    return `Blob ${inspect({\n' +
+        '      size: this.size,\n' +
+        '      type: this.type,\n' +
+        '    }, opts)}`;\n' +
+        '  }\n' +
+        '\n' +
+        '  [kClone]() {\n' +
+        '    if (this[kNotCloneable]) {\n' +
+        '      // We do not currently allow file-backed Blobs to be cloned or passed across\n' +
+        '      // worker threads.\n' +
+        "      throw new ERR_INVALID_STATE.TypeError('File-backed Blobs are not cloneable');\n" +
+        '    }\n' +
+        '    const handle = this[kHandle];\n' +
+        '    const type = this[kType];\n' +
+        '    const length = this[kLength];\n' +
+        '    return {\n' +
+        '      data: { handle, type, length },\n' +
+        "      deserializeInfo: 'internal/blob:Blob',\n" +
+        '    };\n' +
+        '  }\n' +
+        '\n' +
+        '  [kDeserialize]({ handle, type, length }) {\n' +
+        '    this[kHandle] = handle;\n' +
+        '    this[kType] = type;\n' +
+        '    this[kLength] = length;\n' +
+        '  }\n' +
+        '\n' +
+        '  /**\n' +
+        '   * @readonly\n' +
+        '   * @type {string}\n' +
+        '   */\n' +
+        '  get type() {\n' +
+        '    if (!isBlob(this))\n' +
+        "      throw new ERR_INVALID_THIS('Blob');\n" +
+        '    return this[kType];\n' +
+        '  }\n' +
+        '\n' +
+        '  /**\n' +
+        '   * @readonly\n' +
+        '   * @type {number}\n' +
+        '   */\n' +
+        '  get size() {\n' +
+        '    if (!isBlob(this))\n' +
+        "      throw new ERR_INVALID_THIS('Blob');\n" +
+        '    return this[kLength];\n' +
+        '  }\n' +
+        '\n' +
+        '  /**\n' +
+        '   * @param {number} [start]\n' +
+        '   * @param {number} [end]\n' +
+        '   * @param {string} [contentType]\n' +
+        '   * @returns {Blob}\n' +
+        '   */\n' +
+        "  slice(start = 0, end = this[kLength], contentType = '') {\n" +
+        '    if (!isBlob(this))\n' +
+        "      throw new ERR_INVALID_THIS('Blob');\n" +
+        '\n' +
+        '    // Coerce values to int\n' +
+        '    const opts = { __proto__: null, signed: true };\n' +
+        "    start = convertToInt('start', start, 64, opts);\n" +
+        "    end = convertToInt('end', end, 64, opts);\n" +
+        '\n' +
+        '    if (start < 0) {\n' +
+        '      start = MathMax(this[kLength] + start, 0);\n' +
+        '    } else {\n' +
+        '      start = MathMin(start, this[kLength]);\n' +
+        '    }\n' +
+        '\n' +
+        '    if (end < 0) {\n' +
+        '      end = MathMax(this[kLength] + end, 0);\n' +
+        '    } else {\n' +
+        '      end = MathMin(end, this[kLength]);\n' +
+        '    }\n' +
+        '\n' +
+        '    contentType = `${contentType}`;\n' +
+        '    if (RegExpPrototypeExec(disallowedTypeCharacters, contentType) !== null) {\n' +
+        "      contentType = '';\n" +
+        '    } else {\n' +
+        '      contentType = StringPrototypeToLowerCase(contentType);\n' +
+        '    }\n' +
+        '\n' +
+        '    const span = MathMax(end - start, 0);\n' +
+        '\n' +
+        '    return createBlob(\n' +
+        '      this[kHandle].slice(start, start + span),\n' +
+        '      span,\n' +
+        '      contentType);\n' +
+        '  }\n' +
+        '\n' +
+        '  /**\n' +
+        '   * @returns {Promise<ArrayBuffer>}\n' +
+        '   */\n' +
+        '  arrayBuffer() {\n' +
+        '    if (!isBlob(this))\n' +
+        "      return PromiseReject(new ERR_INVALID_THIS('Blob'));\n" +
+        '\n' +
+        '    return arrayBuffer(this);\n' +
+        '  }\n' +
+        '\n' +
+        '  /**\n' +
+        '   * @returns {Promise<string>}\n' +
+        '   */\n' +
+        '  text() {\n' +
+        '    if (!isBlob(this))\n' +
+        "      return PromiseReject(new ERR_INVALID_THIS('Blob'));\n" +
+        '\n' +
+        '    dec ??= new TextDecoder();\n' +
+        '\n' +
+        '    return PromisePrototypeThen(\n' +
+        '      arrayBuffer(this),\n' +
+        '      (buffer) => dec.decode(buffer));\n' +
+        '  }\n' +
+        '\n' +
+        '  /**\n' +
+        '   * @returns {Promise<Uint8Array>}\n' +
+        '   */\n' +
+        '  bytes() {\n' +
+        '    if (!isBlob(this))\n' +
+        "      return PromiseReject(new ERR_INVALID_THIS('Blob'));\n" +
+        '\n' +
+        '    return PromisePrototypeThen(\n' +
+        '      arrayBuffer(this),\n' +
+        '      (buffer) => new Uint8Array(buffer));\n' +
+        '  }\n' +
+        '\n' +
+        '  /**\n' +
+        '   * @returns {ReadableStream}\n' +
+        '   */\n' +
+        '  stream() {\n' +
+        '    if (!isBlob(this))\n' +
+        "      throw new ERR_INVALID_THIS('Blob');\n" +
+        '\n' +
+        '    const reader = this[kHandle].getReader();\n' +
+        '    return new lazyReadableStream({\n' +
+        "      type: 'bytes',\n" +
+        '      start(c) {\n' +
+        '        // There really should only be one read at a time so using an\n' +
+        '        // array here is purely defensive.\n' +
+        '        this.pendingPulls = [];\n' +
+        '      },\n' +
+        '      pull(c) {\n' +
+        '        const { promise, resolve, reject } = PromiseWithResolvers();\n' +
+        '        this.pendingPulls.push({ resolve, reject });\n' +
+        '        const readNext = () => {\n' +
+        '          reader.pull((status, buffer) => {\n' +
+        '            // If pendingPulls is empty here, the stream had to have\n' +
+        "            // been canceled, and we don't really care about the result.\n" +
+        '            // We can simply exit.\n' +
+        '            if (this.pendingPulls.length === 0) {\n' +
+        '              return;\n' +
+        '            }\n' +
+        '            if (status === 0) {\n' +
+        '              // EOS\n' +
+        '              c.close();\n' +
+        '              // This is to signal the end for byob readers\n' +
+        '              // see https://streams.spec.whatwg.org/#example-rbs-pull\n' +
+        '              c.byobRequest?.respond(0);\n' +
+        '              const pending = this.pendingPulls.shift();\n' +
+        '              pending.resolve();\n' +
+        '              return;\n' +
+        '            } else if (status < 0) {\n' +
+        '              // The read could fail for many different reasons when reading\n' +
+        '              // from a non-memory resident blob part (e.g. file-backed blob).\n' +
+        '              // The error details the system error code.\n' +
+        "              const error = lazyDOMException('The blob could not be read', 'NotReadableError');\n" +
+        '              const pending = this.pendingPulls.shift();\n' +
+        '              c.error(error);\n' +
+        '              pending.reject(error);\n' +
+        '              return;\n' +
+        '            }\n' +
+        '            // ReadableByteStreamController.enqueue errors if we submit a 0-length\n' +
+        '            // buffer. We need to check for that here.\n' +
+        '            if (buffer !== undefined && buffer.byteLength !== 0) {\n' +
+        '              c.enqueue(new Uint8Array(buffer));\n' +
+        '            }\n' +
+        '            // We keep reading until we either reach EOS, some error, or we\n' +
+        '            // hit the flow rate of the stream (c.desiredSize).\n' +
+        '            queueMicrotask(() => {\n' +
+        '              if (c.desiredSize < 0) {\n' +
+        '                // A manual backpressure check.\n' +
+        '                if (this.pendingPulls.length !== 0) {\n' +
+        '                  // A case of waiting pull finished (= not yet canceled)\n' +
+        '                  const pending = this.pendingPulls.shift();\n' +
+        '                  pending.resolve();\n' +
+        '                }\n' +
+        '                return;\n' +
+        '              }\n' +
+        '              readNext();\n' +
+        '            });\n' +
+        '          });\n' +
+        '        };\n' +
+        '        readNext();\n' +
+        '        return promise;\n' +
+        '      },\n' +
+        '      cancel(reason) {\n' +
+        '        // Reject any currently pending pulls here.\n' +
+        '        for (const pending of this.pendingPulls) {\n' +
+        '          pending.reject(reason);\n' +
+        '        }\n' +
+        '        this.pendingPulls = [];\n' +
+        '      },\n' +
+        '    // We set the highWaterMark to 0 because we do not want the stream to\n' +
+        '    // start reading immediately on creation. We want it to wait until read\n' +
+        '    // is called.\n' +
+        '    }, new CountQueuingStrategy({ highWaterMark: 0 }));\n' +
+        '  }\n' +
+        '}'
+    },
+    validateStatus: '[function] function validateStatus(status) {\n' +
+      '    return status >= 200 && status < 300;\n' +
+      '  }',
+    headers: {
+      Accept: 'application/json, text/plain, */*',
+      'User-Agent': 'Hydra Launcher v3.7.6',
+      Authorization: 'Bearer ',
+      'Accept-Encoding': 'gzip, compress, deflate, br'
+    },
+    baseURL: 'https://hydra-api-us-east-1.losbroxas.org',
+    params: {},
+    method: 'get',
+    url: '/decky/release',
+    allowAbsoluteUrls: true
+  },
+  code: 'ETIMEDOUT'
+}
+[2025-12-29 16:40:19.417] [error] (main)         Error on getSteamAppDetails { message: 'read ECONNRESET', code: 'ECONNRESET', name: 'Error' }
+[2025-12-29 16:44:29.693] [error] (main)         Failed to get game achievements for 2592160 {
+  message: 'Error',
+  name: 'AggregateError',
+  stack: 'AggregateError: Error\n' +
+    '    at AxiosError.from (file:///opt/Hydra/resources/app.asar/node_modules/axios/lib/core/AxiosError.js:96:14)\n' +
+    '    at RedirectableRequest.handleRequestError (file:///opt/Hydra/resources/app.asar/node_modules/axios/lib/adapters/http.js:638:25)\n' +
+    '    at RedirectableRequest.emit (node:events:519:28)\n' +
+    '    at eventHandlers.<computed> (/opt/Hydra/resources/app.asar/node_modules/follow-redirects/index.js:49:24)\n' +
+    '    at ClientRequest.emit (node:events:519:28)\n' +
+    '    at emitErrorEvent (node:_http_client:105:11)\n' +
+    '    at TLSSocket.socketErrorListener (node:_http_client:518:5)\n' +
+    '    at TLSSocket.emit (node:events:519:28)\n' +
+    '    at emitErrorNT (node:internal/streams/destroy:170:8)\n' +
+    '    at emitErrorCloseNT (node:internal/streams/destroy:129:3)\n' +
+    '    at Axios.request (file:///opt/Hydra/resources/app.asar/node_modules/axios/lib/core/Axios.js:45:41)\n' +
+    '    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)\n' +
+    '    at async getUnlockedAchievements (file:///opt/Hydra/resources/app.asar/out/main/index.js:1290:30)\n' +
+    '    at async Session.<anonymous> (node:electron/js2c/browser_init:2:107073)',
+  config: {
+    transitional: {
+      silentJSONParsing: true,
+      forcedJSONParsing: true,
+      clarifyTimeoutError: false
+    },
+    adapter: [ 'xhr', 'http', 'fetch' ],
+    transformRequest: [
+      '[function] function transformRequest(data, headers) {\n' +
+        "    const contentType = headers.getContentType() || '';\n" +
+        "    const hasJSONContentType = contentType.indexOf('application/json') > -1;\n" +
+        '    const isObjectPayload = utils.isObject(data);\n' +
+        '\n' +
+        '    if (isObjectPayload && utils.isHTMLForm(data)) {\n' +
+        '      data = new FormData(data);\n' +
+        '    }\n' +
+        '\n' +
+        '    const isFormData = utils.isFormData(data);\n' +
+        '\n' +
+        '    if (isFormData) {\n' +
+        '      return hasJSONContentType ? JSON.stringify(formDataToJSON(data)) : data;\n' +
+        '    }\n' +
+        '\n' +
+        '    if (utils.isArrayBuffer(data) ||\n' +
+        '      utils.isBuffer(data) ||\n' +
+        '      utils.isStream(data) ||\n' +
+        '      utils.isFile(data) ||\n' +
+        '      utils.isBlob(data) ||\n' +
+        '      utils.isReadableStream(data)\n' +
+        '    ) {\n' +
+        '      return data;\n' +
+        '    }\n' +
+        '    if (utils.isArrayBufferView(data)) {\n' +
+        '      return data.buffer;\n' +
+        '    }\n' +
+        '    if (utils.isURLSearchParams(data)) {\n' +
+        "      headers.setContentType('application/x-www-form-urlencoded;charset=utf-8', false);\n" +
+        '      return data.toString();\n' +
+        '    }\n' +
+        '\n' +
+        '    let isFileList;\n' +
+        '\n' +
+        '    if (isObjectPayload) {\n' +
+        "      if (contentType.indexOf('application/x-www-form-urlencoded') > -1) {\n" +
+        '        return toURLEncodedForm(data, this.formSerializer).toString();\n' +
+        '      }\n' +
+        '\n' +
+        "      if ((isFileList = utils.isFileList(data)) || contentType.indexOf('multipart/form-data') > -1) {\n" +
+        '        const _FormData = this.env && this.env.FormData;\n' +
+        '\n' +
+        '        return toFormData(\n' +
+        "          isFileList ? {'files[]': data} : data,\n" +
+        '          _FormData && new _FormData(),\n' +
+        '          this.formSerializer\n' +
+        '        );\n' +
+        '      }\n' +
+        '    }\n' +
+        '\n' +
+        '    if (isObjectPayload || hasJSONContentType ) {\n' +
+        "      headers.setContentType('application/json', false);\n" +
+        '      return stringifySafely(data);\n' +
+        '    }\n' +
+        '\n' +
+        '    return data;\n' +
+        '  }'
+    ],
+    transformResponse: [
+      '[function] function transformResponse(data) {\n' +
+        '    const transitional = this.transitional || defaults.transitional;\n' +
+        '    const forcedJSONParsing = transitional && transitional.forcedJSONParsing;\n' +
+        "    const JSONRequested = this.responseType === 'json';\n" +
+        '\n' +
+        '    if (utils.isResponse(data) || utils.isReadableStream(data)) {\n' +
+        '      return data;\n' +
+        '    }\n' +
+        '\n' +
+        '    if (data && utils.isString(data) && ((forcedJSONParsing && !this.responseType) || JSONRequested)) {\n' +
+        '      const silentJSONParsing = transitional && transitional.silentJSONParsing;\n' +
+        '      const strictJSONParsing = !silentJSONParsing && JSONRequested;\n' +
+        '\n' +
+        '      try {\n' +
+        '        return JSON.parse(data, this.parseReviver);\n' +
+        '      } catch (e) {\n' +
+        '        if (strictJSONParsing) {\n' +
+        "          if (e.name === 'SyntaxError') {\n" +
+        '            throw AxiosError.from(e, AxiosError.ERR_BAD_RESPONSE, this, null, this.response);\n' +
+        '          }\n' +
+        '          throw e;\n' +
+        '        }\n' +
+        '      }\n' +
+        '    }\n' +
+        '\n' +
+        '    return data;\n' +
+        '  }'
+    ],
+    timeout: 0,
+    xsrfCookieName: 'XSRF-TOKEN',
+    xsrfHeaderName: 'X-XSRF-TOKEN',
+    maxContentLength: -1,
+    maxBodyLength: -1,
+    env: {
+      FormData: '[function] function FormData(options) {\n' +
+        '  if (!(this instanceof FormData)) {\n' +
+        '    return new FormData(options);\n' +
+        '  }\n' +
+        '\n' +
+        '  this._overheadLength = 0;\n' +
+        '  this._valueLength = 0;\n' +
+        '  this._valuesToMeasure = [];\n' +
+        '\n' +
+        '  CombinedStream.call(this);\n' +
+        '\n' +
+        '  options = options || {}; // eslint-disable-line no-param-reassign\n' +
+        '  for (var option in options) { // eslint-disable-line no-restricted-syntax\n' +
+        '    this[option] = options[option];\n' +
+        '  }\n' +
+        '}',
+      Blob: '[function] class Blob {\n' +
+        '  /**\n' +
+        '   * @typedef {string|ArrayBuffer|ArrayBufferView|Blob} SourcePart\n' +
+        '   */\n' +
+        '\n' +
+        '  /**\n' +
+        '   * @param {SourcePart[]} [sources]\n' +
+        '   * @param {{\n' +
+        '   *   endings? : string,\n' +
+        '   *   type? : string,\n' +
+        '   * }} [options]\n' +
+        '   * @constructs {Blob}\n' +
+        '   */\n' +
+        '  constructor(sources = [], options) {\n' +
+        '    markTransferMode(this, true, false);\n' +
+        '\n' +
+        '    if (sources === null ||\n' +
+        "        typeof sources[SymbolIterator] !== 'function' ||\n" +
+        "        typeof sources === 'string') {\n" +
+        "      throw new ERR_INVALID_ARG_TYPE('sources', 'a sequence', sources);\n" +
+        '    }\n' +
+        "    validateDictionary(options, 'options');\n" +
+        '    let {\n' +
+        "      type = '',\n" +
+        "      endings = 'transparent',\n" +
+        '    } = options ?? kEmptyObject;\n' +
+        '\n' +
+        '    endings = `${endings}`;\n' +
+        "    if (endings !== 'transparent' && endings !== 'native')\n" +
+        "      throw new ERR_INVALID_ARG_VALUE('options.endings', endings);\n" +
+        '\n' +
+        '    let length = 0;\n' +
+        '    const sources_ = ArrayFrom(sources, (source) => {\n' +
+        '      const { 0: len, 1: src } = getSource(source, endings);\n' +
+        '      length += len;\n' +
+        '      return src;\n' +
+        '    });\n' +
+        '\n' +
+        '    if (length > kMaxLength)\n' +
+        '      throw new ERR_BUFFER_TOO_LARGE(kMaxLength);\n' +
+        '\n' +
+        '    this[kHandle] = _createBlob(sources_, length);\n' +
+        '    this[kLength] = length;\n' +
+        '\n' +
+        '    type = `${type}`;\n' +
+        '    this[kType] = RegExpPrototypeExec(disallowedTypeCharacters, type) !== null ?\n' +
+        "      '' : StringPrototypeToLowerCase(type);\n" +
+        '  }\n' +
+        '\n' +
+        '  [kInspect](depth, options) {\n' +
+        '    if (depth < 0)\n' +
+        '      return this;\n' +
+        '\n' +
+        '    const opts = {\n' +
+        '      ...options,\n' +
+        '      depth: options.depth == null ? null : options.depth - 1,\n' +
+        '    };\n' +
+        '\n' +
+        '    return `Blob ${inspect({\n' +
+        '      size: this.size,\n' +
+        '      type: this.type,\n' +
+        '    }, opts)}`;\n' +
+        '  }\n' +
+        '\n' +
+        '  [kClone]() {\n' +
+        '    if (this[kNotCloneable]) {\n' +
+        '      // We do not currently allow file-backed Blobs to be cloned or passed across\n' +
+        '      // worker threads.\n' +
+        "      throw new ERR_INVALID_STATE.TypeError('File-backed Blobs are not cloneable');\n" +
+        '    }\n' +
+        '    const handle = this[kHandle];\n' +
+        '    const type = this[kType];\n' +
+        '    const length = this[kLength];\n' +
+        '    return {\n' +
+        '      data: { handle, type, length },\n' +
+        "      deserializeInfo: 'internal/blob:Blob',\n" +
+        '    };\n' +
+        '  }\n' +
+        '\n' +
+        '  [kDeserialize]({ handle, type, length }) {\n' +
+        '    this[kHandle] = handle;\n' +
+        '    this[kType] = type;\n' +
+        '    this[kLength] = length;\n' +
+        '  }\n' +
+        '\n' +
+        '  /**\n' +
+        '   * @readonly\n' +
+        '   * @type {string}\n' +
+        '   */\n' +
+        '  get type() {\n' +
+        '    if (!isBlob(this))\n' +
+        "      throw new ERR_INVALID_THIS('Blob');\n" +
+        '    return this[kType];\n' +
+        '  }\n' +
+        '\n' +
+        '  /**\n' +
+        '   * @readonly\n' +
+        '   * @type {number}\n' +
+        '   */\n' +
+        '  get size() {\n' +
+        '    if (!isBlob(this))\n' +
+        "      throw new ERR_INVALID_THIS('Blob');\n" +
+        '    return this[kLength];\n' +
+        '  }\n' +
+        '\n' +
+        '  /**\n' +
+        '   * @param {number} [start]\n' +
+        '   * @param {number} [end]\n' +
+        '   * @param {string} [contentType]\n' +
+        '   * @returns {Blob}\n' +
+        '   */\n' +
+        "  slice(start = 0, end = this[kLength], contentType = '') {\n" +
+        '    if (!isBlob(this))\n' +
+        "      throw new ERR_INVALID_THIS('Blob');\n" +
+        '\n' +
+        '    // Coerce values to int\n' +
+        '    const opts = { __proto__: null, signed: true };\n' +
+        "    start = convertToInt('start', start, 64, opts);\n" +
+        "    end = convertToInt('end', end, 64, opts);\n" +
+        '\n' +
+        '    if (start < 0) {\n' +
+        '      start = MathMax(this[kLength] + start, 0);\n' +
+        '    } else {\n' +
+        '      start = MathMin(start, this[kLength]);\n' +
+        '    }\n' +
+        '\n' +
+        '    if (end < 0) {\n' +
+        '      end = MathMax(this[kLength] + end, 0);\n' +
+        '    } else {\n' +
+        '      end = MathMin(end, this[kLength]);\n' +
+        '    }\n' +
+        '\n' +
+        '    contentType = `${contentType}`;\n' +
+        '    if (RegExpPrototypeExec(disallowedTypeCharacters, contentType) !== null) {\n' +
+        "      contentType = '';\n" +
+        '    } else {\n' +
+        '      contentType = StringPrototypeToLowerCase(contentType);\n' +
+        '    }\n' +
+        '\n' +
+        '    const span = MathMax(end - start, 0);\n' +
+        '\n' +
+        '    return createBlob(\n' +
+        '      this[kHandle].slice(start, start + span),\n' +
+        '      span,\n' +
+        '      contentType);\n' +
+        '  }\n' +
+        '\n' +
+        '  /**\n' +
+        '   * @returns {Promise<ArrayBuffer>}\n' +
+        '   */\n' +
+        '  arrayBuffer() {\n' +
+        '    if (!isBlob(this))\n' +
+        "      return PromiseReject(new ERR_INVALID_THIS('Blob'));\n" +
+        '\n' +
+        '    return arrayBuffer(this);\n' +
+        '  }\n' +
+        '\n' +
+        '  /**\n' +
+        '   * @returns {Promise<string>}\n' +
+        '   */\n' +
+        '  text() {\n' +
+        '    if (!isBlob(this))\n' +
+        "      return PromiseReject(new ERR_INVALID_THIS('Blob'));\n" +
+        '\n' +
+        '    dec ??= new TextDecoder();\n' +
+        '\n' +
+        '    return PromisePrototypeThen(\n' +
+        '      arrayBuffer(this),\n' +
+        '      (buffer) => dec.decode(buffer));\n' +
+        '  }\n' +
+        '\n' +
+        '  /**\n' +
+        '   * @returns {Promise<Uint8Array>}\n' +
+        '   */\n' +
+        '  bytes() {\n' +
+        '    if (!isBlob(this))\n' +
+        "      return PromiseReject(new ERR_INVALID_THIS('Blob'));\n" +
+        '\n' +
+        '    return PromisePrototypeThen(\n' +
+        '      arrayBuffer(this),\n' +
+        '      (buffer) => new Uint8Array(buffer));\n' +
+        '  }\n' +
+        '\n' +
+        '  /**\n' +
+        '   * @returns {ReadableStream}\n' +
+        '   */\n' +
+        '  stream() {\n' +
+        '    if (!isBlob(this))\n' +
+        "      throw new ERR_INVALID_THIS('Blob');\n" +
+        '\n' +
+        '    const reader = this[kHandle].getReader();\n' +
+        '    return new lazyReadableStream({\n' +
+        "      type: 'bytes',\n" +
+        '      start(c) {\n' +
+        '        // There really should only be one read at a time so using an\n' +
+        '        // array here is purely defensive.\n' +
+        '        this.pendingPulls = [];\n' +
+        '      },\n' +
+        '      pull(c) {\n' +
+        '        const { promise, resolve, reject } = PromiseWithResolvers();\n' +
+        '        this.pendingPulls.push({ resolve, reject });\n' +
+        '        const readNext = () => {\n' +
+        '          reader.pull((status, buffer) => {\n' +
+        '            // If pendingPulls is empty here, the stream had to have\n' +
+        "            // been canceled, and we don't really care about the result.\n" +
+        '            // We can simply exit.\n' +
+        '            if (this.pendingPulls.length === 0) {\n' +
+        '              return;\n' +
+        '            }\n' +
+        '            if (status === 0) {\n' +
+        '              // EOS\n' +
+        '              c.close();\n' +
+        '              // This is to signal the end for byob readers\n' +
+        '              // see https://streams.spec.whatwg.org/#example-rbs-pull\n' +
+        '              c.byobRequest?.respond(0);\n' +
+        '              const pending = this.pendingPulls.shift();\n' +
+        '              pending.resolve();\n' +
+        '              return;\n' +
+        '            } else if (status < 0) {\n' +
+        '              // The read could fail for many different reasons when reading\n' +
+        '              // from a non-memory resident blob part (e.g. file-backed blob).\n' +
+        '              // The error details the system error code.\n' +
+        "              const error = lazyDOMException('The blob could not be read', 'NotReadableError');\n" +
+        '              const pending = this.pendingPulls.shift();\n' +
+        '              c.error(error);\n' +
+        '              pending.reject(error);\n' +
+        '              return;\n' +
+        '            }\n' +
+        '            // ReadableByteStreamController.enqueue errors if we submit a 0-length\n' +
+        '            // buffer. We need to check for that here.\n' +
+        '            if (buffer !== undefined && buffer.byteLength !== 0) {\n' +
+        '              c.enqueue(new Uint8Array(buffer));\n' +
+        '            }\n' +
+        '            // We keep reading until we either reach EOS, some error, or we\n' +
+        '            // hit the flow rate of the stream (c.desiredSize).\n' +
+        '            queueMicrotask(() => {\n' +
+        '              if (c.desiredSize < 0) {\n' +
+        '                // A manual backpressure check.\n' +
+        '                if (this.pendingPulls.length !== 0) {\n' +
+        '                  // A case of waiting pull finished (= not yet canceled)\n' +
+        '                  const pending = this.pendingPulls.shift();\n' +
+        '                  pending.resolve();\n' +
+        '                }\n' +
+        '                return;\n' +
+        '              }\n' +
+        '              readNext();\n' +
+        '            });\n' +
+        '          });\n' +
+        '        };\n' +
+        '        readNext();\n' +
+        '        return promise;\n' +
+        '      },\n' +
+        '      cancel(reason) {\n' +
+        '        // Reject any currently pending pulls here.\n' +
+        '        for (const pending of this.pendingPulls) {\n' +
+        '          pending.reject(reason);\n' +
+        '        }\n' +
+        '        this.pendingPulls = [];\n' +
+        '      },\n' +
+        '    // We set the highWaterMark to 0 because we do not want the stream to\n' +
+        '    // start reading immediately on creation. We want it to wait until read\n' +
+        '    // is called.\n' +
+        '    }, new CountQueuingStrategy({ highWaterMark: 0 }));\n' +
+        '  }\n' +
+        '}'
+    },
+    validateStatus: '[function] function validateStatus(status) {\n' +
+      '    return status >= 200 && status < 300;\n' +
+      '  }',
+    headers: {
+      Accept: 'application/json, text/plain, */*',
+      'User-Agent': 'Hydra Launcher v3.7.6',
+      Authorization: 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJ4eTBOS2JKNSIsInNlc3Npb25JZCI6IlZnUFA3NzlnIiwic2NvcGUiOlsiKiJdLCJpYXQiOjE3NjcwMzc0MjAsImV4cCI6MTc2NzA0MTAyMH0.qPJUMd0rwIxh7xvAqJXg1_C8gWngJCpjptRBJ9Dg_uA',
+      'Accept-Encoding': 'gzip, compress, deflate, br'
+    },
+    baseURL: 'https://hydra-api-us-east-1.losbroxas.org',
+    params: { language: 'pt-BR' },
+    method: 'get',
+    url: '/games/steam/2592160/achievements',
+    allowAbsoluteUrls: true
+  },
+  code: 'ETIMEDOUT'
+}
+[2025-12-29 16:48:08.142] [error] (main)         Failed to add download source: {
+  message: 'Error',
+  name: 'AggregateError',
+  stack: 'AggregateError: Error\n' +
+    '    at AxiosError.from (file:///opt/Hydra/resources/app.asar/node_modules/axios/lib/core/AxiosError.js:96:14)\n' +
+    '    at RedirectableRequest.handleRequestError (file:///opt/Hydra/resources/app.asar/node_modules/axios/lib/adapters/http.js:638:25)\n' +
+    '    at RedirectableRequest.emit (node:events:519:28)\n' +
+    '    at eventHandlers.<computed> (/opt/Hydra/resources/app.asar/node_modules/follow-redirects/index.js:49:24)\n' +
+    '    at ClientRequest.emit (node:events:519:28)\n' +
+    '    at emitErrorEvent (node:_http_client:105:11)\n' +
+    '    at TLSSocket.socketErrorListener (node:_http_client:518:5)\n' +
+    '    at TLSSocket.emit (node:events:519:28)\n' +
+    '    at emitErrorNT (node:internal/streams/destroy:170:8)\n' +
+    '    at emitErrorCloseNT (node:internal/streams/destroy:129:3)\n' +
+    '    at Axios.request (file:///opt/Hydra/resources/app.asar/node_modules/axios/lib/core/Axios.js:45:41)\n' +
+    '    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)\n' +
+    '    at async addDownloadSource (file:///opt/Hydra/resources/app.asar/out/main/index-DE9Ugvq-.js:340:32)\n' +
+    '    at async Session.<anonymous> (node:electron/js2c/browser_init:2:107073)',
+  config: {
+    transitional: {
+      silentJSONParsing: true,
+      forcedJSONParsing: true,
+      clarifyTimeoutError: false
+    },
+    adapter: [ 'xhr', 'http', 'fetch' ],
+    transformRequest: [
+      '[function] function transformRequest(data, headers) {\n' +
+        "    const contentType = headers.getContentType() || '';\n" +
+        "    const hasJSONContentType = contentType.indexOf('application/json') > -1;\n" +
+        '    const isObjectPayload = utils.isObject(data);\n' +
+        '\n' +
+        '    if (isObjectPayload && utils.isHTMLForm(data)) {\n' +
+        '      data = new FormData(data);\n' +
+        '    }\n' +
+        '\n' +
+        '    const isFormData = utils.isFormData(data);\n' +
+        '\n' +
+        '    if (isFormData) {\n' +
+        '      return hasJSONContentType ? JSON.stringify(formDataToJSON(data)) : data;\n' +
+        '    }\n' +
+        '\n' +
+        '    if (utils.isArrayBuffer(data) ||\n' +
+        '      utils.isBuffer(data) ||\n' +
+        '      utils.isStream(data) ||\n' +
+        '      utils.isFile(data) ||\n' +
+        '      utils.isBlob(data) ||\n' +
+        '      utils.isReadableStream(data)\n' +
+        '    ) {\n' +
+        '      return data;\n' +
+        '    }\n' +
+        '    if (utils.isArrayBufferView(data)) {\n' +
+        '      return data.buffer;\n' +
+        '    }\n' +
+        '    if (utils.isURLSearchParams(data)) {\n' +
+        "      headers.setContentType('application/x-www-form-urlencoded;charset=utf-8', false);\n" +
+        '      return data.toString();\n' +
+        '    }\n' +
+        '\n' +
+        '    let isFileList;\n' +
+        '\n' +
+        '    if (isObjectPayload) {\n' +
+        "      if (contentType.indexOf('application/x-www-form-urlencoded') > -1) {\n" +
+        '        return toURLEncodedForm(data, this.formSerializer).toString();\n' +
+        '      }\n' +
+        '\n' +
+        "      if ((isFileList = utils.isFileList(data)) || contentType.indexOf('multipart/form-data') > -1) {\n" +
+        '        const _FormData = this.env && this.env.FormData;\n' +
+        '\n' +
+        '        return toFormData(\n' +
+        "          isFileList ? {'files[]': data} : data,\n" +
+        '          _FormData && new _FormData(),\n' +
+        '          this.formSerializer\n' +
+        '        );\n' +
+        '      }\n' +
+        '    }\n' +
+        '\n' +
+        '    if (isObjectPayload || hasJSONContentType ) {\n' +
+        "      headers.setContentType('application/json', false);\n" +
+        '      return stringifySafely(data);\n' +
+        '    }\n' +
+        '\n' +
+        '    return data;\n' +
+        '  }'
+    ],
+    transformResponse: [
+      '[function] function transformResponse(data) {\n' +
+        '    const transitional = this.transitional || defaults.transitional;\n' +
+        '    const forcedJSONParsing = transitional && transitional.forcedJSONParsing;\n' +
+        "    const JSONRequested = this.responseType === 'json';\n" +
+        '\n' +
+        '    if (utils.isResponse(data) || utils.isReadableStream(data)) {\n' +
+        '      return data;\n' +
+        '    }\n' +
+        '\n' +
+        '    if (data && utils.isString(data) && ((forcedJSONParsing && !this.responseType) || JSONRequested)) {\n' +
+        '      const silentJSONParsing = transitional && transitional.silentJSONParsing;\n' +
+        '      const strictJSONParsing = !silentJSONParsing && JSONRequested;\n' +
+        '\n' +
+        '      try {\n' +
+        '        return JSON.parse(data, this.parseReviver);\n' +
+        '      } catch (e) {\n' +
+        '        if (strictJSONParsing) {\n' +
+        "          if (e.name === 'SyntaxError') {\n" +
+        '            throw AxiosError.from(e, AxiosError.ERR_BAD_RESPONSE, this, null, this.response);\n' +
+        '          }\n' +
+        '          throw e;\n' +
+        '        }\n' +
+        '      }\n' +
+        '    }\n' +
+        '\n' +
+        '    return data;\n' +
+        '  }'
+    ],
+    timeout: 0,
+    xsrfCookieName: 'XSRF-TOKEN',
+    xsrfHeaderName: 'X-XSRF-TOKEN',
+    maxContentLength: -1,
+    maxBodyLength: -1,
+    env: {
+      FormData: '[function] function FormData(options) {\n' +
+        '  if (!(this instanceof FormData)) {\n' +
+        '    return new FormData(options);\n' +
+        '  }\n' +
+        '\n' +
+        '  this._overheadLength = 0;\n' +
+        '  this._valueLength = 0;\n' +
+        '  this._valuesToMeasure = [];\n' +
+        '\n' +
+        '  CombinedStream.call(this);\n' +
+        '\n' +
+        '  options = options || {}; // eslint-disable-line no-param-reassign\n' +
+        '  for (var option in options) { // eslint-disable-line no-restricted-syntax\n' +
+        '    this[option] = options[option];\n' +
+        '  }\n' +
+        '}',
+      Blob: '[function] class Blob {\n' +
+        '  /**\n' +
+        '   * @typedef {string|ArrayBuffer|ArrayBufferView|Blob} SourcePart\n' +
+        '   */\n' +
+        '\n' +
+        '  /**\n' +
+        '   * @param {SourcePart[]} [sources]\n' +
+        '   * @param {{\n' +
+        '   *   endings? : string,\n' +
+        '   *   type? : string,\n' +
+        '   * }} [options]\n' +
+        '   * @constructs {Blob}\n' +
+        '   */\n' +
+        '  constructor(sources = [], options) {\n' +
+        '    markTransferMode(this, true, false);\n' +
+        '\n' +
+        '    if (sources === null ||\n' +
+        "        typeof sources[SymbolIterator] !== 'function' ||\n" +
+        "        typeof sources === 'string') {\n" +
+        "      throw new ERR_INVALID_ARG_TYPE('sources', 'a sequence', sources);\n" +
+        '    }\n' +
+        "    validateDictionary(options, 'options');\n" +
+        '    let {\n' +
+        "      type = '',\n" +
+        "      endings = 'transparent',\n" +
+        '    } = options ?? kEmptyObject;\n' +
+        '\n' +
+        '    endings = `${endings}`;\n' +
+        "    if (endings !== 'transparent' && endings !== 'native')\n" +
+        "      throw new ERR_INVALID_ARG_VALUE('options.endings', endings);\n" +
+        '\n' +
+        '    let length = 0;\n' +
+        '    const sources_ = ArrayFrom(sources, (source) => {\n' +
+        '      const { 0: len, 1: src } = getSource(source, endings);\n' +
+        '      length += len;\n' +
+        '      return src;\n' +
+        '    });\n' +
+        '\n' +
+        '    if (length > kMaxLength)\n' +
+        '      throw new ERR_BUFFER_TOO_LARGE(kMaxLength);\n' +
+        '\n' +
+        '    this[kHandle] = _createBlob(sources_, length);\n' +
+        '    this[kLength] = length;\n' +
+        '\n' +
+        '    type = `${type}`;\n' +
+        '    this[kType] = RegExpPrototypeExec(disallowedTypeCharacters, type) !== null ?\n' +
+        "      '' : StringPrototypeToLowerCase(type);\n" +
+        '  }\n' +
+        '\n' +
+        '  [kInspect](depth, options) {\n' +
+        '    if (depth < 0)\n' +
+        '      return this;\n' +
+        '\n' +
+        '    const opts = {\n' +
+        '      ...options,\n' +
+        '      depth: options.depth == null ? null : options.depth - 1,\n' +
+        '    };\n' +
+        '\n' +
+        '    return `Blob ${inspect({\n' +
+        '      size: this.size,\n' +
+        '      type: this.type,\n' +
+        '    }, opts)}`;\n' +
+        '  }\n' +
+        '\n' +
+        '  [kClone]() {\n' +
+        '    if (this[kNotCloneable]) {\n' +
+        '      // We do not currently allow file-backed Blobs to be cloned or passed across\n' +
+        '      // worker threads.\n' +
+        "      throw new ERR_INVALID_STATE.TypeError('File-backed Blobs are not cloneable');\n" +
+        '    }\n' +
+        '    const handle = this[kHandle];\n' +
+        '    const type = this[kType];\n' +
+        '    const length = this[kLength];\n' +
+        '    return {\n' +
+        '      data: { handle, type, length },\n' +
+        "      deserializeInfo: 'internal/blob:Blob',\n" +
+        '    };\n' +
+        '  }\n' +
+        '\n' +
+        '  [kDeserialize]({ handle, type, length }) {\n' +
+        '    this[kHandle] = handle;\n' +
+        '    this[kType] = type;\n' +
+        '    this[kLength] = length;\n' +
+        '  }\n' +
+        '\n' +
+        '  /**\n' +
+        '   * @readonly\n' +
+        '   * @type {string}\n' +
+        '   */\n' +
+        '  get type() {\n' +
+        '    if (!isBlob(this))\n' +
+        "      throw new ERR_INVALID_THIS('Blob');\n" +
+        '    return this[kType];\n' +
+        '  }\n' +
+        '\n' +
+        '  /**\n' +
+        '   * @readonly\n' +
+        '   * @type {number}\n' +
+        '   */\n' +
+        '  get size() {\n' +
+        '    if (!isBlob(this))\n' +
+        "      throw new ERR_INVALID_THIS('Blob');\n" +
+        '    return this[kLength];\n' +
+        '  }\n' +
+        '\n' +
+        '  /**\n' +
+        '   * @param {number} [start]\n' +
+        '   * @param {number} [end]\n' +
+        '   * @param {string} [contentType]\n' +
+        '   * @returns {Blob}\n' +
+        '   */\n' +
+        "  slice(start = 0, end = this[kLength], contentType = '') {\n" +
+        '    if (!isBlob(this))\n' +
+        "      throw new ERR_INVALID_THIS('Blob');\n" +
+        '\n' +
+        '    // Coerce values to int\n' +
+        '    const opts = { __proto__: null, signed: true };\n' +
+        "    start = convertToInt('start', start, 64, opts);\n" +
+        "    end = convertToInt('end', end, 64, opts);\n" +
+        '\n' +
+        '    if (start < 0) {\n' +
+        '      start = MathMax(this[kLength] + start, 0);\n' +
+        '    } else {\n' +
+        '      start = MathMin(start, this[kLength]);\n' +
+        '    }\n' +
+        '\n' +
+        '    if (end < 0) {\n' +
+        '      end = MathMax(this[kLength] + end, 0);\n' +
+        '    } else {\n' +
+        '      end = MathMin(end, this[kLength]);\n' +
+        '    }\n' +
+        '\n' +
+        '    contentType = `${contentType}`;\n' +
+        '    if (RegExpPrototypeExec(disallowedTypeCharacters, contentType) !== null) {\n' +
+        "      contentType = '';\n" +
+        '    } else {\n' +
+        '      contentType = StringPrototypeToLowerCase(contentType);\n' +
+        '    }\n' +
+        '\n' +
+        '    const span = MathMax(end - start, 0);\n' +
+        '\n' +
+        '    return createBlob(\n' +
+        '      this[kHandle].slice(start, start + span),\n' +
+        '      span,\n' +
+        '      contentType);\n' +
+        '  }\n' +
+        '\n' +
+        '  /**\n' +
+        '   * @returns {Promise<ArrayBuffer>}\n' +
+        '   */\n' +
+        '  arrayBuffer() {\n' +
+        '    if (!isBlob(this))\n' +
+        "      return PromiseReject(new ERR_INVALID_THIS('Blob'));\n" +
+        '\n' +
+        '    return arrayBuffer(this);\n' +
+        '  }\n' +
+        '\n' +
+        '  /**\n' +
+        '   * @returns {Promise<string>}\n' +
+        '   */\n' +
+        '  text() {\n' +
+        '    if (!isBlob(this))\n' +
+        "      return PromiseReject(new ERR_INVALID_THIS('Blob'));\n" +
+        '\n' +
+        '    dec ??= new TextDecoder();\n' +
+        '\n' +
+        '    return PromisePrototypeThen(\n' +
+        '      arrayBuffer(this),\n' +
+        '      (buffer) => dec.decode(buffer));\n' +
+        '  }\n' +
+        '\n' +
+        '  /**\n' +
+        '   * @returns {Promise<Uint8Array>}\n' +
+        '   */\n' +
+        '  bytes() {\n' +
+        '    if (!isBlob(this))\n' +
+        "      return PromiseReject(new ERR_INVALID_THIS('Blob'));\n" +
+        '\n' +
+        '    return PromisePrototypeThen(\n' +
+        '      arrayBuffer(this),\n' +
+        '      (buffer) => new Uint8Array(buffer));\n' +
+        '  }\n' +
+        '\n' +
+        '  /**\n' +
+        '   * @returns {ReadableStream}\n' +
+        '   */\n' +
+        '  stream() {\n' +
+        '    if (!isBlob(this))\n' +
+        "      throw new ERR_INVALID_THIS('Blob');\n" +
+        '\n' +
+        '    const reader = this[kHandle].getReader();\n' +
+        '    return new lazyReadableStream({\n' +
+        "      type: 'bytes',\n" +
+        '      start(c) {\n' +
+        '        // There really should only be one read at a time so using an\n' +
+        '        // array here is purely defensive.\n' +
+        '        this.pendingPulls = [];\n' +
+        '      },\n' +
+        '      pull(c) {\n' +
+        '        const { promise, resolve, reject } = PromiseWithResolvers();\n' +
+        '        this.pendingPulls.push({ resolve, reject });\n' +
+        '        const readNext = () => {\n' +
+        '          reader.pull((status, buffer) => {\n' +
+        '            // If pendingPulls is empty here, the stream had to have\n' +
+        "            // been canceled, and we don't really care about the result.\n" +
+        '            // We can simply exit.\n' +
+        '            if (this.pendingPulls.length === 0) {\n' +
+        '              return;\n' +
+        '            }\n' +
+        '            if (status === 0) {\n' +
+        '              // EOS\n' +
+        '              c.close();\n' +
+        '              // This is to signal the end for byob readers\n' +
+        '              // see https://streams.spec.whatwg.org/#example-rbs-pull\n' +
+        '              c.byobRequest?.respond(0);\n' +
+        '              const pending = this.pendingPulls.shift();\n' +
+        '              pending.resolve();\n' +
+        '              return;\n' +
+        '            } else if (status < 0) {\n' +
+        '              // The read could fail for many different reasons when reading\n' +
+        '              // from a non-memory resident blob part (e.g. file-backed blob).\n' +
+        '              // The error details the system error code.\n' +
+        "              const error = lazyDOMException('The blob could not be read', 'NotReadableError');\n" +
+        '              const pending = this.pendingPulls.shift();\n' +
+        '              c.error(error);\n' +
+        '              pending.reject(error);\n' +
+        '              return;\n' +
+        '            }\n' +
+        '            // ReadableByteStreamController.enqueue errors if we submit a 0-length\n' +
+        '            // buffer. We need to check for that here.\n' +
+        '            if (buffer !== undefined && buffer.byteLength !== 0) {\n' +
+        '              c.enqueue(new Uint8Array(buffer));\n' +
+        '            }\n' +
+        '            // We keep reading until we either reach EOS, some error, or we\n' +
+        '            // hit the flow rate of the stream (c.desiredSize).\n' +
+        '            queueMicrotask(() => {\n' +
+        '              if (c.desiredSize < 0) {\n' +
+        '                // A manual backpressure check.\n' +
+        '                if (this.pendingPulls.length !== 0) {\n' +
+        '                  // A case of waiting pull finished (= not yet canceled)\n' +
+        '                  const pending = this.pendingPulls.shift();\n' +
+        '                  pending.resolve();\n' +
+        '                }\n' +
+        '                return;\n' +
+        '              }\n' +
+        '              readNext();\n' +
+        '            });\n' +
+        '          });\n' +
+        '        };\n' +
+        '        readNext();\n' +
+        '        return promise;\n' +
+        '      },\n' +
+        '      cancel(reason) {\n' +
+        '        // Reject any currently pending pulls here.\n' +
+        '        for (const pending of this.pendingPulls) {\n' +
+        '          pending.reject(reason);\n' +
+        '        }\n' +
+        '        this.pendingPulls = [];\n' +
+        '      },\n' +
+        '    // We set the highWaterMark to 0 because we do not want the stream to\n' +
+        '    // start reading immediately on creation. We want it to wait until read\n' +
+        '    // is called.\n' +
+        '    }, new CountQueuingStrategy({ highWaterMark: 0 }));\n' +
+        '  }\n' +
+        '}'
+    },
+    validateStatus: '[function] function validateStatus(status) {\n' +
+      '    return status >= 200 && status < 300;\n' +
+      '  }',
+    headers: {
+      Accept: 'application/json, text/plain, */*',
+      'Content-Type': 'application/json',
+      'User-Agent': 'Hydra Launcher v3.7.6',
+      Authorization: 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJ4eTBOS2JKNSIsInNlc3Npb25JZCI6IlZnUFA3NzlnIiwic2NvcGUiOlsiKiJdLCJpYXQiOjE3NjcwMzc0MjAsImV4cCI6MTc2NzA0MTAyMH0.qPJUMd0rwIxh7xvAqJXg1_C8gWngJCpjptRBJ9Dg_uA',
+      'Content-Length': '39',
+      'Accept-Encoding': 'gzip, compress, deflate, br'
+    },
+    baseURL: 'https://hydra-api-us-east-1.losbroxas.org',
+    method: 'post',
+    url: '/download-sources',
+    data: '{"url":"https://fitgirl-repacks.site/"}',
+    allowAbsoluteUrls: true
+  },
+  code: 'ETIMEDOUT'
+}
+[2025-12-29 16:48:08.147] [error] (renderer)     Failed to add download source: Error: Error invoking remote method 'addDownloadSource': AggregateError: Error
+[2025-12-29 16:48:13.216] [error] (main)         Failed to add download source: {
+  message: 'Request failed with status code 400',
+  name: 'AxiosError',
+  stack: 'AxiosError: Request failed with status code 400\n' +
+    '    at settle (file:///opt/Hydra/resources/app.asar/node_modules/axios/lib/core/settle.js:19:12)\n' +
+    '    at IncomingMessage.handleStreamEnd (file:///opt/Hydra/resources/app.asar/node_modules/axios/lib/adapters/http.js:617:11)\n' +
+    '    at IncomingMessage.emit (node:events:531:35)\n' +
+    '    at endReadableNT (node:internal/streams/readable:1698:12)\n' +
+    '    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)\n' +
+    '    at Axios.request (file:///opt/Hydra/resources/app.asar/node_modules/axios/lib/core/Axios.js:45:41)\n' +
+    '    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)\n' +
+    '    at async addDownloadSource (file:///opt/Hydra/resources/app.asar/out/main/index-DE9Ugvq-.js:340:32)\n' +
+    '    at async Session.<anonymous> (node:electron/js2c/browser_init:2:107073)',
+  config: {
+    transitional: {
+      silentJSONParsing: true,
+      forcedJSONParsing: true,
+      clarifyTimeoutError: false
+    },
+    adapter: [ 'xhr', 'http', 'fetch' ],
+    transformRequest: [
+      '[function] function transformRequest(data, headers) {\n' +
+        "    const contentType = headers.getContentType() || '';\n" +
+        "    const hasJSONContentType = contentType.indexOf('application/json') > -1;\n" +
+        '    const isObjectPayload = utils.isObject(data);\n' +
+        '\n' +
+        '    if (isObjectPayload && utils.isHTMLForm(data)) {\n' +
+        '      data = new FormData(data);\n' +
+        '    }\n' +
+        '\n' +
+        '    const isFormData = utils.isFormData(data);\n' +
+        '\n' +
+        '    if (isFormData) {\n' +
+        '      return hasJSONContentType ? JSON.stringify(formDataToJSON(data)) : data;\n' +
+        '    }\n' +
+        '\n' +
+        '    if (utils.isArrayBuffer(data) ||\n' +
+        '      utils.isBuffer(data) ||\n' +
+        '      utils.isStream(data) ||\n' +
+        '      utils.isFile(data) ||\n' +
+        '      utils.isBlob(data) ||\n' +
+        '      utils.isReadableStream(data)\n' +
+        '    ) {\n' +
+        '      return data;\n' +
+        '    }\n' +
+        '    if (utils.isArrayBufferView(data)) {\n' +
+        '      return data.buffer;\n' +
+        '    }\n' +
+        '    if (utils.isURLSearchParams(data)) {\n' +
+        "      headers.setContentType('application/x-www-form-urlencoded;charset=utf-8', false);\n" +
+        '      return data.toString();\n' +
+        '    }\n' +
+        '\n' +
+        '    let isFileList;\n' +
+        '\n' +
+        '    if (isObjectPayload) {\n' +
+        "      if (contentType.indexOf('application/x-www-form-urlencoded') > -1) {\n" +
+        '        return toURLEncodedForm(data, this.formSerializer).toString();\n' +
+        '      }\n' +
+        '\n' +
+        "      if ((isFileList = utils.isFileList(data)) || contentType.indexOf('multipart/form-data') > -1) {\n" +
+        '        const _FormData = this.env && this.env.FormData;\n' +
+        '\n' +
+        '        return toFormData(\n' +
+        "          isFileList ? {'files[]': data} : data,\n" +
+        '          _FormData && new _FormData(),\n' +
+        '          this.formSerializer\n' +
+        '        );\n' +
+        '      }\n' +
+        '    }\n' +
+        '\n' +
+        '    if (isObjectPayload || hasJSONContentType ) {\n' +
+        "      headers.setContentType('application/json', false);\n" +
+        '      return stringifySafely(data);\n' +
+        '    }\n' +
+        '\n' +
+        '    return data;\n' +
+        '  }'
+    ],
+    transformResponse: [
+      '[function] function transformResponse(data) {\n' +
+        '    const transitional = this.transitional || defaults.transitional;\n' +
+        '    const forcedJSONParsing = transitional && transitional.forcedJSONParsing;\n' +
+        "    const JSONRequested = this.responseType === 'json';\n" +
+        '\n' +
+        '    if (utils.isResponse(data) || utils.isReadableStream(data)) {\n' +
+        '      return data;\n' +
+        '    }\n' +
+        '\n' +
+        '    if (data && utils.isString(data) && ((forcedJSONParsing && !this.responseType) || JSONRequested)) {\n' +
+        '      const silentJSONParsing = transitional && transitional.silentJSONParsing;\n' +
+        '      const strictJSONParsing = !silentJSONParsing && JSONRequested;\n' +
+        '\n' +
+        '      try {\n' +
+        '        return JSON.parse(data, this.parseReviver);\n' +
+        '      } catch (e) {\n' +
+        '        if (strictJSONParsing) {\n' +
+        "          if (e.name === 'SyntaxError') {\n" +
+        '            throw AxiosError.from(e, AxiosError.ERR_BAD_RESPONSE, this, null, this.response);\n' +
+        '          }\n' +
+        '          throw e;\n' +
+        '        }\n' +
+        '      }\n' +
+        '    }\n' +
+        '\n' +
+        '    return data;\n' +
+        '  }'
+    ],
+    timeout: 0,
+    xsrfCookieName: 'XSRF-TOKEN',
+    xsrfHeaderName: 'X-XSRF-TOKEN',
+    maxContentLength: -1,
+    maxBodyLength: -1,
+    env: {
+      FormData: '[function] function FormData(options) {\n' +
+        '  if (!(this instanceof FormData)) {\n' +
+        '    return new FormData(options);\n' +
+        '  }\n' +
+        '\n' +
+        '  this._overheadLength = 0;\n' +
+        '  this._valueLength = 0;\n' +
+        '  this._valuesToMeasure = [];\n' +
+        '\n' +
+        '  CombinedStream.call(this);\n' +
+        '\n' +
+        '  options = options || {}; // eslint-disable-line no-param-reassign\n' +
+        '  for (var option in options) { // eslint-disable-line no-restricted-syntax\n' +
+        '    this[option] = options[option];\n' +
+        '  }\n' +
+        '}',
+      Blob: '[function] class Blob {\n' +
+        '  /**\n' +
+        '   * @typedef {string|ArrayBuffer|ArrayBufferView|Blob} SourcePart\n' +
+        '   */\n' +
+        '\n' +
+        '  /**\n' +
+        '   * @param {SourcePart[]} [sources]\n' +
+        '   * @param {{\n' +
+        '   *   endings? : string,\n' +
+        '   *   type? : string,\n' +
+        '   * }} [options]\n' +
+        '   * @constructs {Blob}\n' +
+        '   */\n' +
+        '  constructor(sources = [], options) {\n' +
+        '    markTransferMode(this, true, false);\n' +
+        '\n' +
+        '    if (sources === null ||\n' +
+        "        typeof sources[SymbolIterator] !== 'function' ||\n" +
+        "        typeof sources === 'string') {\n" +
+        "      throw new ERR_INVALID_ARG_TYPE('sources', 'a sequence', sources);\n" +
+        '    }\n' +
+        "    validateDictionary(options, 'options');\n" +
+        '    let {\n' +
+        "      type = '',\n" +
+        "      endings = 'transparent',\n" +
+        '    } = options ?? kEmptyObject;\n' +
+        '\n' +
+        '    endings = `${endings}`;\n' +
+        "    if (endings !== 'transparent' && endings !== 'native')\n" +
+        "      throw new ERR_INVALID_ARG_VALUE('options.endings', endings);\n" +
+        '\n' +
+        '    let length = 0;\n' +
+        '    const sources_ = ArrayFrom(sources, (source) => {\n' +
+        '      const { 0: len, 1: src } = getSource(source, endings);\n' +
+        '      length += len;\n' +
+        '      return src;\n' +
+        '    });\n' +
+        '\n' +
+        '    if (length > kMaxLength)\n' +
+        '      throw new ERR_BUFFER_TOO_LARGE(kMaxLength);\n' +
+        '\n' +
+        '    this[kHandle] = _createBlob(sources_, length);\n' +
+        '    this[kLength] = length;\n' +
+        '\n' +
+        '    type = `${type}`;\n' +
+        '    this[kType] = RegExpPrototypeExec(disallowedTypeCharacters, type) !== null ?\n' +
+        "      '' : StringPrototypeToLowerCase(type);\n" +
+        '  }\n' +
+        '\n' +
+        '  [kInspect](depth, options) {\n' +
+        '    if (depth < 0)\n' +
+        '      return this;\n' +
+        '\n' +
+        '    const opts = {\n' +
+        '      ...options,\n' +
+        '      depth: options.depth == null ? null : options.depth - 1,\n' +
+        '    };\n' +
+        '\n' +
+        '    return `Blob ${inspect({\n' +
+        '      size: this.size,\n' +
+        '      type: this.type,\n' +
+        '    }, opts)}`;\n' +
+        '  }\n' +
+        '\n' +
+        '  [kClone]() {\n' +
+        '    if (this[kNotCloneable]) {\n' +
+        '      // We do not currently allow file-backed Blobs to be cloned or passed across\n' +
+        '      // worker threads.\n' +
+        "      throw new ERR_INVALID_STATE.TypeError('File-backed Blobs are not cloneable');\n" +
+        '    }\n' +
+        '    const handle = this[kHandle];\n' +
+        '    const type = this[kType];\n' +
+        '    const length = this[kLength];\n' +
+        '    return {\n' +
+        '      data: { handle, type, length },\n' +
+        "      deserializeInfo: 'internal/blob:Blob',\n" +
+        '    };\n' +
+        '  }\n' +
+        '\n' +
+        '  [kDeserialize]({ handle, type, length }) {\n' +
+        '    this[kHandle] = handle;\n' +
+        '    this[kType] = type;\n' +
+        '    this[kLength] = length;\n' +
+        '  }\n' +
+        '\n' +
+        '  /**\n' +
+        '   * @readonly\n' +
+        '   * @type {string}\n' +
+        '   */\n' +
+        '  get type() {\n' +
+        '    if (!isBlob(this))\n' +
+        "      throw new ERR_INVALID_THIS('Blob');\n" +
+        '    return this[kType];\n' +
+        '  }\n' +
+        '\n' +
+        '  /**\n' +
+        '   * @readonly\n' +
+        '   * @type {number}\n' +
+        '   */\n' +
+        '  get size() {\n' +
+        '    if (!isBlob(this))\n' +
+        "      throw new ERR_INVALID_THIS('Blob');\n" +
+        '    return this[kLength];\n' +
+        '  }\n' +
+        '\n' +
+        '  /**\n' +
+        '   * @param {number} [start]\n' +
+        '   * @param {number} [end]\n' +
+        '   * @param {string} [contentType]\n' +
+        '   * @returns {Blob}\n' +
+        '   */\n' +
+        "  slice(start = 0, end = this[kLength], contentType = '') {\n" +
+        '    if (!isBlob(this))\n' +
+        "      throw new ERR_INVALID_THIS('Blob');\n" +
+        '\n' +
+        '    // Coerce values to int\n' +
+        '    const opts = { __proto__: null, signed: true };\n' +
+        "    start = convertToInt('start', start, 64, opts);\n" +
+        "    end = convertToInt('end', end, 64, opts);\n" +
+        '\n' +
+        '    if (start < 0) {\n' +
+        '      start = MathMax(this[kLength] + start, 0);\n' +
+        '    } else {\n' +
+        '      start = MathMin(start, this[kLength]);\n' +
+        '    }\n' +
+        '\n' +
+        '    if (end < 0) {\n' +
+        '      end = MathMax(this[kLength] + end, 0);\n' +
+        '    } else {\n' +
+        '      end = MathMin(end, this[kLength]);\n' +
+        '    }\n' +
+        '\n' +
+        '    contentType = `${contentType}`;\n' +
+        '    if (RegExpPrototypeExec(disallowedTypeCharacters, contentType) !== null) {\n' +
+        "      contentType = '';\n" +
+        '    } else {\n' +
+        '      contentType = StringPrototypeToLowerCase(contentType);\n' +
+        '    }\n' +
+        '\n' +
+        '    const span = MathMax(end - start, 0);\n' +
+        '\n' +
+        '    return createBlob(\n' +
+        '      this[kHandle].slice(start, start + span),\n' +
+        '      span,\n' +
+        '      contentType);\n' +
+        '  }\n' +
+        '\n' +
+        '  /**\n' +
+        '   * @returns {Promise<ArrayBuffer>}\n' +
+        '   */\n' +
+        '  arrayBuffer() {\n' +
+        '    if (!isBlob(this))\n' +
+        "      return PromiseReject(new ERR_INVALID_THIS('Blob'));\n" +
+        '\n' +
+        '    return arrayBuffer(this);\n' +
+        '  }\n' +
+        '\n' +
+        '  /**\n' +
+        '   * @returns {Promise<string>}\n' +
+        '   */\n' +
+        '  text() {\n' +
+        '    if (!isBlob(this))\n' +
+        "      return PromiseReject(new ERR_INVALID_THIS('Blob'));\n" +
+        '\n' +
+        '    dec ??= new TextDecoder();\n' +
+        '\n' +
+        '    return PromisePrototypeThen(\n' +
+        '      arrayBuffer(this),\n' +
+        '      (buffer) => dec.decode(buffer));\n' +
+        '  }\n' +
+        '\n' +
+        '  /**\n' +
+        '   * @returns {Promise<Uint8Array>}\n' +
+        '   */\n' +
+        '  bytes() {\n' +
+        '    if (!isBlob(this))\n' +
+        "      return PromiseReject(new ERR_INVALID_THIS('Blob'));\n" +
+        '\n' +
+        '    return PromisePrototypeThen(\n' +
+        '      arrayBuffer(this),\n' +
+        '      (buffer) => new Uint8Array(buffer));\n' +
+        '  }\n' +
+        '\n' +
+        '  /**\n' +
+        '   * @returns {ReadableStream}\n' +
+        '   */\n' +
+        '  stream() {\n' +
+        '    if (!isBlob(this))\n' +
+        "      throw new ERR_INVALID_THIS('Blob');\n" +
+        '\n' +
+        '    const reader = this[kHandle].getReader();\n' +
+        '    return new lazyReadableStream({\n' +
+        "      type: 'bytes',\n" +
+        '      start(c) {\n' +
+        '        // There really should only be one read at a time so using an\n' +
+        '        // array here is purely defensive.\n' +
+        '        this.pendingPulls = [];\n' +
+        '      },\n' +
+        '      pull(c) {\n' +
+        '        const { promise, resolve, reject } = PromiseWithResolvers();\n' +
+        '        this.pendingPulls.push({ resolve, reject });\n' +
+        '        const readNext = () => {\n' +
+        '          reader.pull((status, buffer) => {\n' +
+        '            // If pendingPulls is empty here, the stream had to have\n' +
+        "            // been canceled, and we don't really care about the result.\n" +
+        '            // We can simply exit.\n' +
+        '            if (this.pendingPulls.length === 0) {\n' +
+        '              return;\n' +
+        '            }\n' +
+        '            if (status === 0) {\n' +
+        '              // EOS\n' +
+        '              c.close();\n' +
+        '              // This is to signal the end for byob readers\n' +
+        '              // see https://streams.spec.whatwg.org/#example-rbs-pull\n' +
+        '              c.byobRequest?.respond(0);\n' +
+        '              const pending = this.pendingPulls.shift();\n' +
+        '              pending.resolve();\n' +
+        '              return;\n' +
+        '            } else if (status < 0) {\n' +
+        '              // The read could fail for many different reasons when reading\n' +
+        '              // from a non-memory resident blob part (e.g. file-backed blob).\n' +
+        '              // The error details the system error code.\n' +
+        "              const error = lazyDOMException('The blob could not be read', 'NotReadableError');\n" +
+        '              const pending = this.pendingPulls.shift();\n' +
+        '              c.error(error);\n' +
+        '              pending.reject(error);\n' +
+        '              return;\n' +
+        '            }\n' +
+        '            // ReadableByteStreamController.enqueue errors if we submit a 0-length\n' +
+        '            // buffer. We need to check for that here.\n' +
+        '            if (buffer !== undefined && buffer.byteLength !== 0) {\n' +
+        '              c.enqueue(new Uint8Array(buffer));\n' +
+        '            }\n' +
+        '            // We keep reading until we either reach EOS, some error, or we\n' +
+        '            // hit the flow rate of the stream (c.desiredSize).\n' +
+        '            queueMicrotask(() => {\n' +
+        '              if (c.desiredSize < 0) {\n' +
+        '                // A manual backpressure check.\n' +
+        '                if (this.pendingPulls.length !== 0) {\n' +
+        '                  // A case of waiting pull finished (= not yet canceled)\n' +
+        '                  const pending = this.pendingPulls.shift();\n' +
+        '                  pending.resolve();\n' +
+        '                }\n' +
+        '                return;\n' +
+        '              }\n' +
+        '              readNext();\n' +
+        '            });\n' +
+        '          });\n' +
+        '        };\n' +
+        '        readNext();\n' +
+        '        return promise;\n' +
+        '      },\n' +
+        '      cancel(reason) {\n' +
+        '        // Reject any currently pending pulls here.\n' +
+        '        for (const pending of this.pendingPulls) {\n' +
+        '          pending.reject(reason);\n' +
+        '        }\n' +
+        '        this.pendingPulls = [];\n' +
+        '      },\n' +
+        '    // We set the highWaterMark to 0 because we do not want the stream to\n' +
+        '    // start reading immediately on creation. We want it to wait until read\n' +
+        '    // is called.\n' +
+        '    }, new CountQueuingStrategy({ highWaterMark: 0 }));\n' +
+        '  }\n' +
+        '}'
+    },
+    validateStatus: '[function] function validateStatus(status) {\n' +
+      '    return status >= 200 && status < 300;\n' +
+      '  }',
+    headers: {
+      Accept: 'application/json, text/plain, */*',
+      'Content-Type': 'application/json',
+      'User-Agent': 'Hydra Launcher v3.7.6',
+      Authorization: 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJ4eTBOS2JKNSIsInNlc3Npb25JZCI6IlZnUFA3NzlnIiwic2NvcGUiOlsiKiJdLCJpYXQiOjE3NjcwMzc0MjAsImV4cCI6MTc2NzA0MTAyMH0.qPJUMd0rwIxh7xvAqJXg1_C8gWngJCpjptRBJ9Dg_uA',
+      'Content-Length': '39',
+      'Accept-Encoding': 'gzip, compress, deflate, br'
+    },
+    baseURL: 'https://hydra-api-us-east-1.losbroxas.org',
+    method: 'post',
+    url: '/download-sources',
+    data: '{"url":"https://fitgirl-repacks.site/"}',
+    allowAbsoluteUrls: true
+  },
+  code: 'ERR_BAD_REQUEST',
+  status: 400
+}
+[2025-12-29 16:48:13.221] [error] (renderer)     Failed to add download source: Error: Error invoking remote method 'addDownloadSource': AxiosError: Request failed with status code 400
+[2025-12-29 16:48:15.853] [error] (main)         Failed to add download source: {
+  message: 'Request failed with status code 400',
+  name: 'AxiosError',
+  stack: 'AxiosError: Request failed with status code 400\n' +
+    '    at settle (file:///opt/Hydra/resources/app.asar/node_modules/axios/lib/core/settle.js:19:12)\n' +
+    '    at IncomingMessage.handleStreamEnd (file:///opt/Hydra/resources/app.asar/node_modules/axios/lib/adapters/http.js:617:11)\n' +
+    '    at IncomingMessage.emit (node:events:531:35)\n' +
+    '    at endReadableNT (node:internal/streams/readable:1698:12)\n' +
+    '    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)\n' +
+    '    at Axios.request (file:///opt/Hydra/resources/app.asar/node_modules/axios/lib/core/Axios.js:45:41)\n' +
+    '    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)\n' +
+    '    at async addDownloadSource (file:///opt/Hydra/resources/app.asar/out/main/index-DE9Ugvq-.js:340:32)\n' +
+    '    at async Session.<anonymous> (node:electron/js2c/browser_init:2:107073)',
+  config: {
+    transitional: {
+      silentJSONParsing: true,
+      forcedJSONParsing: true,
+      clarifyTimeoutError: false
+    },
+    adapter: [ 'xhr', 'http', 'fetch' ],
+    transformRequest: [
+      '[function] function transformRequest(data, headers) {\n' +
+        "    const contentType = headers.getContentType() || '';\n" +
+        "    const hasJSONContentType = contentType.indexOf('application/json') > -1;\n" +
+        '    const isObjectPayload = utils.isObject(data);\n' +
+        '\n' +
+        '    if (isObjectPayload && utils.isHTMLForm(data)) {\n' +
+        '      data = new FormData(data);\n' +
+        '    }\n' +
+        '\n' +
+        '    const isFormData = utils.isFormData(data);\n' +
+        '\n' +
+        '    if (isFormData) {\n' +
+        '      return hasJSONContentType ? JSON.stringify(formDataToJSON(data)) : data;\n' +
+        '    }\n' +
+        '\n' +
+        '    if (utils.isArrayBuffer(data) ||\n' +
+        '      utils.isBuffer(data) ||\n' +
+        '      utils.isStream(data) ||\n' +
+        '      utils.isFile(data) ||\n' +
+        '      utils.isBlob(data) ||\n' +
+        '      utils.isReadableStream(data)\n' +
+        '    ) {\n' +
+        '      return data;\n' +
+        '    }\n' +
+        '    if (utils.isArrayBufferView(data)) {\n' +
+        '      return data.buffer;\n' +
+        '    }\n' +
+        '    if (utils.isURLSearchParams(data)) {\n' +
+        "      headers.setContentType('application/x-www-form-urlencoded;charset=utf-8', false);\n" +
+        '      return data.toString();\n' +
+        '    }\n' +
+        '\n' +
+        '    let isFileList;\n' +
+        '\n' +
+        '    if (isObjectPayload) {\n' +
+        "      if (contentType.indexOf('application/x-www-form-urlencoded') > -1) {\n" +
+        '        return toURLEncodedForm(data, this.formSerializer).toString();\n' +
+        '      }\n' +
+        '\n' +
+        "      if ((isFileList = utils.isFileList(data)) || contentType.indexOf('multipart/form-data') > -1) {\n" +
+        '        const _FormData = this.env && this.env.FormData;\n' +
+        '\n' +
+        '        return toFormData(\n' +
+        "          isFileList ? {'files[]': data} : data,\n" +
+        '          _FormData && new _FormData(),\n' +
+        '          this.formSerializer\n' +
+        '        );\n' +
+        '      }\n' +
+        '    }\n' +
+        '\n' +
+        '    if (isObjectPayload || hasJSONContentType ) {\n' +
+        "      headers.setContentType('application/json', false);\n" +
+        '      return stringifySafely(data);\n' +
+        '    }\n' +
+        '\n' +
+        '    return data;\n' +
+        '  }'
+    ],
+    transformResponse: [
+      '[function] function transformResponse(data) {\n' +
+        '    const transitional = this.transitional || defaults.transitional;\n' +
+        '    const forcedJSONParsing = transitional && transitional.forcedJSONParsing;\n' +
+        "    const JSONRequested = this.responseType === 'json';\n" +
+        '\n' +
+        '    if (utils.isResponse(data) || utils.isReadableStream(data)) {\n' +
+        '      return data;\n' +
+        '    }\n' +
+        '\n' +
+        '    if (data && utils.isString(data) && ((forcedJSONParsing && !this.responseType) || JSONRequested)) {\n' +
+        '      const silentJSONParsing = transitional && transitional.silentJSONParsing;\n' +
+        '      const strictJSONParsing = !silentJSONParsing && JSONRequested;\n' +
+        '\n' +
+        '      try {\n' +
+        '        return JSON.parse(data, this.parseReviver);\n' +
+        '      } catch (e) {\n' +
+        '        if (strictJSONParsing) {\n' +
+        "          if (e.name === 'SyntaxError') {\n" +
+        '            throw AxiosError.from(e, AxiosError.ERR_BAD_RESPONSE, this, null, this.response);\n' +
+        '          }\n' +
+        '          throw e;\n' +
+        '        }\n' +
+        '      }\n' +
+        '    }\n' +
+        '\n' +
+        '    return data;\n' +
+        '  }'
+    ],
+    timeout: 0,
+    xsrfCookieName: 'XSRF-TOKEN',
+    xsrfHeaderName: 'X-XSRF-TOKEN',
+    maxContentLength: -1,
+    maxBodyLength: -1,
+    env: {
+      FormData: '[function] function FormData(options) {\n' +
+        '  if (!(this instanceof FormData)) {\n' +
+        '    return new FormData(options);\n' +
+        '  }\n' +
+        '\n' +
+        '  this._overheadLength = 0;\n' +
+        '  this._valueLength = 0;\n' +
+        '  this._valuesToMeasure = [];\n' +
+        '\n' +
+        '  CombinedStream.call(this);\n' +
+        '\n' +
+        '  options = options || {}; // eslint-disable-line no-param-reassign\n' +
+        '  for (var option in options) { // eslint-disable-line no-restricted-syntax\n' +
+        '    this[option] = options[option];\n' +
+        '  }\n' +
+        '}',
+      Blob: '[function] class Blob {\n' +
+        '  /**\n' +
+        '   * @typedef {string|ArrayBuffer|ArrayBufferView|Blob} SourcePart\n' +
+        '   */\n' +
+        '\n' +
+        '  /**\n' +
+        '   * @param {SourcePart[]} [sources]\n' +
+        '   * @param {{\n' +
+        '   *   endings? : string,\n' +
+        '   *   type? : string,\n' +
+        '   * }} [options]\n' +
+        '   * @constructs {Blob}\n' +
+        '   */\n' +
+        '  constructor(sources = [], options) {\n' +
+        '    markTransferMode(this, true, false);\n' +
+        '\n' +
+        '    if (sources === null ||\n' +
+        "        typeof sources[SymbolIterator] !== 'function' ||\n" +
+        "        typeof sources === 'string') {\n" +
+        "      throw new ERR_INVALID_ARG_TYPE('sources', 'a sequence', sources);\n" +
+        '    }\n' +
+        "    validateDictionary(options, 'options');\n" +
+        '    let {\n' +
+        "      type = '',\n" +
+        "      endings = 'transparent',\n" +
+        '    } = options ?? kEmptyObject;\n' +
+        '\n' +
+        '    endings = `${endings}`;\n' +
+        "    if (endings !== 'transparent' && endings !== 'native')\n" +
+        "      throw new ERR_INVALID_ARG_VALUE('options.endings', endings);\n" +
+        '\n' +
+        '    let length = 0;\n' +
+        '    const sources_ = ArrayFrom(sources, (source) => {\n' +
+        '      const { 0: len, 1: src } = getSource(source, endings);\n' +
+        '      length += len;\n' +
+        '      return src;\n' +
+        '    });\n' +
+        '\n' +
+        '    if (length > kMaxLength)\n' +
+        '      throw new ERR_BUFFER_TOO_LARGE(kMaxLength);\n' +
+        '\n' +
+        '    this[kHandle] = _createBlob(sources_, length);\n' +
+        '    this[kLength] = length;\n' +
+        '\n' +
+        '    type = `${type}`;\n' +
+        '    this[kType] = RegExpPrototypeExec(disallowedTypeCharacters, type) !== null ?\n' +
+        "      '' : StringPrototypeToLowerCase(type);\n" +
+        '  }\n' +
+        '\n' +
+        '  [kInspect](depth, options) {\n' +
+        '    if (depth < 0)\n' +
+        '      return this;\n' +
+        '\n' +
+        '    const opts = {\n' +
+        '      ...options,\n' +
+        '      depth: options.depth == null ? null : options.depth - 1,\n' +
+        '    };\n' +
+        '\n' +
+        '    return `Blob ${inspect({\n' +
+        '      size: this.size,\n' +
+        '      type: this.type,\n' +
+        '    }, opts)}`;\n' +
+        '  }\n' +
+        '\n' +
+        '  [kClone]() {\n' +
+        '    if (this[kNotCloneable]) {\n' +
+        '      // We do not currently allow file-backed Blobs to be cloned or passed across\n' +
+        '      // worker threads.\n' +
+        "      throw new ERR_INVALID_STATE.TypeError('File-backed Blobs are not cloneable');\n" +
+        '    }\n' +
+        '    const handle = this[kHandle];\n' +
+        '    const type = this[kType];\n' +
+        '    const length = this[kLength];\n' +
+        '    return {\n' +
+        '      data: { handle, type, length },\n' +
+        "      deserializeInfo: 'internal/blob:Blob',\n" +
+        '    };\n' +
+        '  }\n' +
+        '\n' +
+        '  [kDeserialize]({ handle, type, length }) {\n' +
+        '    this[kHandle] = handle;\n' +
+        '    this[kType] = type;\n' +
+        '    this[kLength] = length;\n' +
+        '  }\n' +
+        '\n' +
+        '  /**\n' +
+        '   * @readonly\n' +
+        '   * @type {string}\n' +
+        '   */\n' +
+        '  get type() {\n' +
+        '    if (!isBlob(this))\n' +
+        "      throw new ERR_INVALID_THIS('Blob');\n" +
+        '    return this[kType];\n' +
+        '  }\n' +
+        '\n' +
+        '  /**\n' +
+        '   * @readonly\n' +
+        '   * @type {number}\n' +
+        '   */\n' +
+        '  get size() {\n' +
+        '    if (!isBlob(this))\n' +
+        "      throw new ERR_INVALID_THIS('Blob');\n" +
+        '    return this[kLength];\n' +
+        '  }\n' +
+        '\n' +
+        '  /**\n' +
+        '   * @param {number} [start]\n' +
+        '   * @param {number} [end]\n' +
+        '   * @param {string} [contentType]\n' +
+        '   * @returns {Blob}\n' +
+        '   */\n' +
+        "  slice(start = 0, end = this[kLength], contentType = '') {\n" +
+        '    if (!isBlob(this))\n' +
+        "      throw new ERR_INVALID_THIS('Blob');\n" +
+        '\n' +
+        '    // Coerce values to int\n' +
+        '    const opts = { __proto__: null, signed: true };\n' +
+        "    start = convertToInt('start', start, 64, opts);\n" +
+        "    end = convertToInt('end', end, 64, opts);\n" +
+        '\n' +
+        '    if (start < 0) {\n' +
+        '      start = MathMax(this[kLength] + start, 0);\n' +
+        '    } else {\n' +
+        '      start = MathMin(start, this[kLength]);\n' +
+        '    }\n' +
+        '\n' +
+        '    if (end < 0) {\n' +
+        '      end = MathMax(this[kLength] + end, 0);\n' +
+        '    } else {\n' +
+        '      end = MathMin(end, this[kLength]);\n' +
+        '    }\n' +
+        '\n' +
+        '    contentType = `${contentType}`;\n' +
+        '    if (RegExpPrototypeExec(disallowedTypeCharacters, contentType) !== null) {\n' +
+        "      contentType = '';\n" +
+        '    } else {\n' +
+        '      contentType = StringPrototypeToLowerCase(contentType);\n' +
+        '    }\n' +
+        '\n' +
+        '    const span = MathMax(end - start, 0);\n' +
+        '\n' +
+        '    return createBlob(\n' +
+        '      this[kHandle].slice(start, start + span),\n' +
+        '      span,\n' +
+        '      contentType);\n' +
+        '  }\n' +
+        '\n' +
+        '  /**\n' +
+        '   * @returns {Promise<ArrayBuffer>}\n' +
+        '   */\n' +
+        '  arrayBuffer() {\n' +
+        '    if (!isBlob(this))\n' +
+        "      return PromiseReject(new ERR_INVALID_THIS('Blob'));\n" +
+        '\n' +
+        '    return arrayBuffer(this);\n' +
+        '  }\n' +
+        '\n' +
+        '  /**\n' +
+        '   * @returns {Promise<string>}\n' +
+        '   */\n' +
+        '  text() {\n' +
+        '    if (!isBlob(this))\n' +
+        "      return PromiseReject(new ERR_INVALID_THIS('Blob'));\n" +
+        '\n' +
+        '    dec ??= new TextDecoder();\n' +
+        '\n' +
+        '    return PromisePrototypeThen(\n' +
+        '      arrayBuffer(this),\n' +
+        '      (buffer) => dec.decode(buffer));\n' +
+        '  }\n' +
+        '\n' +
+        '  /**\n' +
+        '   * @returns {Promise<Uint8Array>}\n' +
+        '   */\n' +
+        '  bytes() {\n' +
+        '    if (!isBlob(this))\n' +
+        "      return PromiseReject(new ERR_INVALID_THIS('Blob'));\n" +
+        '\n' +
+        '    return PromisePrototypeThen(\n' +
+        '      arrayBuffer(this),\n' +
+        '      (buffer) => new Uint8Array(buffer));\n' +
+        '  }\n' +
+        '\n' +
+        '  /**\n' +
+        '   * @returns {ReadableStream}\n' +
+        '   */\n' +
+        '  stream() {\n' +
+        '    if (!isBlob(this))\n' +
+        "      throw new ERR_INVALID_THIS('Blob');\n" +
+        '\n' +
+        '    const reader = this[kHandle].getReader();\n' +
+        '    return new lazyReadableStream({\n' +
+        "      type: 'bytes',\n" +
+        '      start(c) {\n' +
+        '        // There really should only be one read at a time so using an\n' +
+        '        // array here is purely defensive.\n' +
+        '        this.pendingPulls = [];\n' +
+        '      },\n' +
+        '      pull(c) {\n' +
+        '        const { promise, resolve, reject } = PromiseWithResolvers();\n' +
+        '        this.pendingPulls.push({ resolve, reject });\n' +
+        '        const readNext = () => {\n' +
+        '          reader.pull((status, buffer) => {\n' +
+        '            // If pendingPulls is empty here, the stream had to have\n' +
+        "            // been canceled, and we don't really care about the result.\n" +
+        '            // We can simply exit.\n' +
+        '            if (this.pendingPulls.length === 0) {\n' +
+        '              return;\n' +
+        '            }\n' +
+        '            if (status === 0) {\n' +
+        '              // EOS\n' +
+        '              c.close();\n' +
+        '              // This is to signal the end for byob readers\n' +
+        '              // see https://streams.spec.whatwg.org/#example-rbs-pull\n' +
+        '              c.byobRequest?.respond(0);\n' +
+        '              const pending = this.pendingPulls.shift();\n' +
+        '              pending.resolve();\n' +
+        '              return;\n' +
+        '            } else if (status < 0) {\n' +
+        '              // The read could fail for many different reasons when reading\n' +
+        '              // from a non-memory resident blob part (e.g. file-backed blob).\n' +
+        '              // The error details the system error code.\n' +
+        "              const error = lazyDOMException('The blob could not be read', 'NotReadableError');\n" +
+        '              const pending = this.pendingPulls.shift();\n' +
+        '              c.error(error);\n' +
+        '              pending.reject(error);\n' +
+        '              return;\n' +
+        '            }\n' +
+        '            // ReadableByteStreamController.enqueue errors if we submit a 0-length\n' +
+        '            // buffer. We need to check for that here.\n' +
+        '            if (buffer !== undefined && buffer.byteLength !== 0) {\n' +
+        '              c.enqueue(new Uint8Array(buffer));\n' +
+        '            }\n' +
+        '            // We keep reading until we either reach EOS, some error, or we\n' +
+        '            // hit the flow rate of the stream (c.desiredSize).\n' +
+        '            queueMicrotask(() => {\n' +
+        '              if (c.desiredSize < 0) {\n' +
+        '                // A manual backpressure check.\n' +
+        '                if (this.pendingPulls.length !== 0) {\n' +
+        '                  // A case of waiting pull finished (= not yet canceled)\n' +
+        '                  const pending = this.pendingPulls.shift();\n' +
+        '                  pending.resolve();\n' +
+        '                }\n' +
+        '                return;\n' +
+        '              }\n' +
+        '              readNext();\n' +
+        '            });\n' +
+        '          });\n' +
+        '        };\n' +
+        '        readNext();\n' +
+        '        return promise;\n' +
+        '      },\n' +
+        '      cancel(reason) {\n' +
+        '        // Reject any currently pending pulls here.\n' +
+        '        for (const pending of this.pendingPulls) {\n' +
+        '          pending.reject(reason);\n' +
+        '        }\n' +
+        '        this.pendingPulls = [];\n' +
+        '      },\n' +
+        '    // We set the highWaterMark to 0 because we do not want the stream to\n' +
+        '    // start reading immediately on creation. We want it to wait until read\n' +
+        '    // is called.\n' +
+        '    }, new CountQueuingStrategy({ highWaterMark: 0 }));\n' +
+        '  }\n' +
+        '}'
+    },
+    validateStatus: '[function] function validateStatus(status) {\n' +
+      '    return status >= 200 && status < 300;\n' +
+      '  }',
+    headers: {
+      Accept: 'application/json, text/plain, */*',
+      'Content-Type': 'application/json',
+      'User-Agent': 'Hydra Launcher v3.7.6',
+      Authorization: 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJ4eTBOS2JKNSIsInNlc3Npb25JZCI6IlZnUFA3NzlnIiwic2NvcGUiOlsiKiJdLCJpYXQiOjE3NjcwMzc0MjAsImV4cCI6MTc2NzA0MTAyMH0.qPJUMd0rwIxh7xvAqJXg1_C8gWngJCpjptRBJ9Dg_uA',
+      'Content-Length': '38',
+      'Accept-Encoding': 'gzip, compress, deflate, br'
+    },
+    baseURL: 'https://hydra-api-us-east-1.losbroxas.org',
+    method: 'post',
+    url: '/download-sources',
+    data: '{"url":"https://fitgirl-repacks.site"}',
+    allowAbsoluteUrls: true
+  },
+  code: 'ERR_BAD_REQUEST',
+  status: 400
+}
+[2025-12-29 16:48:15.859] [error] (renderer)     Failed to add download source: Error: Error invoking remote method 'addDownloadSource': AxiosError: Request failed with status code 400
+[2025-12-29 16:48:32.720] [error] (main)         Failed to add download source: {
+  message: 'Request failed with status code 400',
+  name: 'AxiosError',
+  stack: 'AxiosError: Request failed with status code 400\n' +
+    '    at settle (file:///opt/Hydra/resources/app.asar/node_modules/axios/lib/core/settle.js:19:12)\n' +
+    '    at IncomingMessage.handleStreamEnd (file:///opt/Hydra/resources/app.asar/node_modules/axios/lib/adapters/http.js:617:11)\n' +
+    '    at IncomingMessage.emit (node:events:531:35)\n' +
+    '    at endReadableNT (node:internal/streams/readable:1698:12)\n' +
+    '    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)\n' +
+    '    at Axios.request (file:///opt/Hydra/resources/app.asar/node_modules/axios/lib/core/Axios.js:45:41)\n' +
+    '    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)\n' +
+    '    at async addDownloadSource (file:///opt/Hydra/resources/app.asar/out/main/index-DE9Ugvq-.js:340:32)\n' +
+    '    at async Session.<anonymous> (node:electron/js2c/browser_init:2:107073)',
+  config: {
+    transitional: {
+      silentJSONParsing: true,
+      forcedJSONParsing: true,
+      clarifyTimeoutError: false
+    },
+    adapter: [ 'xhr', 'http', 'fetch' ],
+    transformRequest: [
+      '[function] function transformRequest(data, headers) {\n' +
+        "    const contentType = headers.getContentType() || '';\n" +
+        "    const hasJSONContentType = contentType.indexOf('application/json') > -1;\n" +
+        '    const isObjectPayload = utils.isObject(data);\n' +
+        '\n' +
+        '    if (isObjectPayload && utils.isHTMLForm(data)) {\n' +
+        '      data = new FormData(data);\n' +
+        '    }\n' +
+        '\n' +
+        '    const isFormData = utils.isFormData(data);\n' +
+        '\n' +
+        '    if (isFormData) {\n' +
+        '      return hasJSONContentType ? JSON.stringify(formDataToJSON(data)) : data;\n' +
+        '    }\n' +
+        '\n' +
+        '    if (utils.isArrayBuffer(data) ||\n' +
+        '      utils.isBuffer(data) ||\n' +
+        '      utils.isStream(data) ||\n' +
+        '      utils.isFile(data) ||\n' +
+        '      utils.isBlob(data) ||\n' +
+        '      utils.isReadableStream(data)\n' +
+        '    ) {\n' +
+        '      return data;\n' +
+        '    }\n' +
+        '    if (utils.isArrayBufferView(data)) {\n' +
+        '      return data.buffer;\n' +
+        '    }\n' +
+        '    if (utils.isURLSearchParams(data)) {\n' +
+        "      headers.setContentType('application/x-www-form-urlencoded;charset=utf-8', false);\n" +
+        '      return data.toString();\n' +
+        '    }\n' +
+        '\n' +
+        '    let isFileList;\n' +
+        '\n' +
+        '    if (isObjectPayload) {\n' +
+        "      if (contentType.indexOf('application/x-www-form-urlencoded') > -1) {\n" +
+        '        return toURLEncodedForm(data, this.formSerializer).toString();\n' +
+        '      }\n' +
+        '\n' +
+        "      if ((isFileList = utils.isFileList(data)) || contentType.indexOf('multipart/form-data') > -1) {\n" +
+        '        const _FormData = this.env && this.env.FormData;\n' +
+        '\n' +
+        '        return toFormData(\n' +
+        "          isFileList ? {'files[]': data} : data,\n" +
+        '          _FormData && new _FormData(),\n' +
+        '          this.formSerializer\n' +
+        '        );\n' +
+        '      }\n' +
+        '    }\n' +
+        '\n' +
+        '    if (isObjectPayload || hasJSONContentType ) {\n' +
+        "      headers.setContentType('application/json', false);\n" +
+        '      return stringifySafely(data);\n' +
+        '    }\n' +
+        '\n' +
+        '    return data;\n' +
+        '  }'
+    ],
+    transformResponse: [
+      '[function] function transformResponse(data) {\n' +
+        '    const transitional = this.transitional || defaults.transitional;\n' +
+        '    const forcedJSONParsing = transitional && transitional.forcedJSONParsing;\n' +
+        "    const JSONRequested = this.responseType === 'json';\n" +
+        '\n' +
+        '    if (utils.isResponse(data) || utils.isReadableStream(data)) {\n' +
+        '      return data;\n' +
+        '    }\n' +
+        '\n' +
+        '    if (data && utils.isString(data) && ((forcedJSONParsing && !this.responseType) || JSONRequested)) {\n' +
+        '      const silentJSONParsing = transitional && transitional.silentJSONParsing;\n' +
+        '      const strictJSONParsing = !silentJSONParsing && JSONRequested;\n' +
+        '\n' +
+        '      try {\n' +
+        '        return JSON.parse(data, this.parseReviver);\n' +
+        '      } catch (e) {\n' +
+        '        if (strictJSONParsing) {\n' +
+        "          if (e.name === 'SyntaxError') {\n" +
+        '            throw AxiosError.from(e, AxiosError.ERR_BAD_RESPONSE, this, null, this.response);\n' +
+        '          }\n' +
+        '          throw e;\n' +
+        '        }\n' +
+        '      }\n' +
+        '    }\n' +
+        '\n' +
+        '    return data;\n' +
+        '  }'
+    ],
+    timeout: 0,
+    xsrfCookieName: 'XSRF-TOKEN',
+    xsrfHeaderName: 'X-XSRF-TOKEN',
+    maxContentLength: -1,
+    maxBodyLength: -1,
+    env: {
+      FormData: '[function] function FormData(options) {\n' +
+        '  if (!(this instanceof FormData)) {\n' +
+        '    return new FormData(options);\n' +
+        '  }\n' +
+        '\n' +
+        '  this._overheadLength = 0;\n' +
+        '  this._valueLength = 0;\n' +
+        '  this._valuesToMeasure = [];\n' +
+        '\n' +
+        '  CombinedStream.call(this);\n' +
+        '\n' +
+        '  options = options || {}; // eslint-disable-line no-param-reassign\n' +
+        '  for (var option in options) { // eslint-disable-line no-restricted-syntax\n' +
+        '    this[option] = options[option];\n' +
+        '  }\n' +
+        '}',
+      Blob: '[function] class Blob {\n' +
+        '  /**\n' +
+        '   * @typedef {string|ArrayBuffer|ArrayBufferView|Blob} SourcePart\n' +
+        '   */\n' +
+        '\n' +
+        '  /**\n' +
+        '   * @param {SourcePart[]} [sources]\n' +
+        '   * @param {{\n' +
+        '   *   endings? : string,\n' +
+        '   *   type? : string,\n' +
+        '   * }} [options]\n' +
+        '   * @constructs {Blob}\n' +
+        '   */\n' +
+        '  constructor(sources = [], options) {\n' +
+        '    markTransferMode(this, true, false);\n' +
+        '\n' +
+        '    if (sources === null ||\n' +
+        "        typeof sources[SymbolIterator] !== 'function' ||\n" +
+        "        typeof sources === 'string') {\n" +
+        "      throw new ERR_INVALID_ARG_TYPE('sources', 'a sequence', sources);\n" +
+        '    }\n' +
+        "    validateDictionary(options, 'options');\n" +
+        '    let {\n' +
+        "      type = '',\n" +
+        "      endings = 'transparent',\n" +
+        '    } = options ?? kEmptyObject;\n' +
+        '\n' +
+        '    endings = `${endings}`;\n' +
+        "    if (endings !== 'transparent' && endings !== 'native')\n" +
+        "      throw new ERR_INVALID_ARG_VALUE('options.endings', endings);\n" +
+        '\n' +
+        '    let length = 0;\n' +
+        '    const sources_ = ArrayFrom(sources, (source) => {\n' +
+        '      const { 0: len, 1: src } = getSource(source, endings);\n' +
+        '      length += len;\n' +
+        '      return src;\n' +
+        '    });\n' +
+        '\n' +
+        '    if (length > kMaxLength)\n' +
+        '      throw new ERR_BUFFER_TOO_LARGE(kMaxLength);\n' +
+        '\n' +
+        '    this[kHandle] = _createBlob(sources_, length);\n' +
+        '    this[kLength] = length;\n' +
+        '\n' +
+        '    type = `${type}`;\n' +
+        '    this[kType] = RegExpPrototypeExec(disallowedTypeCharacters, type) !== null ?\n' +
+        "      '' : StringPrototypeToLowerCase(type);\n" +
+        '  }\n' +
+        '\n' +
+        '  [kInspect](depth, options) {\n' +
+        '    if (depth < 0)\n' +
+        '      return this;\n' +
+        '\n' +
+        '    const opts = {\n' +
+        '      ...options,\n' +
+        '      depth: options.depth == null ? null : options.depth - 1,\n' +
+        '    };\n' +
+        '\n' +
+        '    return `Blob ${inspect({\n' +
+        '      size: this.size,\n' +
+        '      type: this.type,\n' +
+        '    }, opts)}`;\n' +
+        '  }\n' +
+        '\n' +
+        '  [kClone]() {\n' +
+        '    if (this[kNotCloneable]) {\n' +
+        '      // We do not currently allow file-backed Blobs to be cloned or passed across\n' +
+        '      // worker threads.\n' +
+        "      throw new ERR_INVALID_STATE.TypeError('File-backed Blobs are not cloneable');\n" +
+        '    }\n' +
+        '    const handle = this[kHandle];\n' +
+        '    const type = this[kType];\n' +
+        '    const length = this[kLength];\n' +
+        '    return {\n' +
+        '      data: { handle, type, length },\n' +
+        "      deserializeInfo: 'internal/blob:Blob',\n" +
+        '    };\n' +
+        '  }\n' +
+        '\n' +
+        '  [kDeserialize]({ handle, type, length }) {\n' +
+        '    this[kHandle] = handle;\n' +
+        '    this[kType] = type;\n' +
+        '    this[kLength] = length;\n' +
+        '  }\n' +
+        '\n' +
+        '  /**\n' +
+        '   * @readonly\n' +
+        '   * @type {string}\n' +
+        '   */\n' +
+        '  get type() {\n' +
+        '    if (!isBlob(this))\n' +
+        "      throw new ERR_INVALID_THIS('Blob');\n" +
+        '    return this[kType];\n' +
+        '  }\n' +
+        '\n' +
+        '  /**\n' +
+        '   * @readonly\n' +
+        '   * @type {number}\n' +
+        '   */\n' +
+        '  get size() {\n' +
+        '    if (!isBlob(this))\n' +
+        "      throw new ERR_INVALID_THIS('Blob');\n" +
+        '    return this[kLength];\n' +
+        '  }\n' +
+        '\n' +
+        '  /**\n' +
+        '   * @param {number} [start]\n' +
+        '   * @param {number} [end]\n' +
+        '   * @param {string} [contentType]\n' +
+        '   * @returns {Blob}\n' +
+        '   */\n' +
+        "  slice(start = 0, end = this[kLength], contentType = '') {\n" +
+        '    if (!isBlob(this))\n' +
+        "      throw new ERR_INVALID_THIS('Blob');\n" +
+        '\n' +
+        '    // Coerce values to int\n' +
+        '    const opts = { __proto__: null, signed: true };\n' +
+        "    start = convertToInt('start', start, 64, opts);\n" +
+        "    end = convertToInt('end', end, 64, opts);\n" +
+        '\n' +
+        '    if (start < 0) {\n' +
+        '      start = MathMax(this[kLength] + start, 0);\n' +
+        '    } else {\n' +
+        '      start = MathMin(start, this[kLength]);\n' +
+        '    }\n' +
+        '\n' +
+        '    if (end < 0) {\n' +
+        '      end = MathMax(this[kLength] + end, 0);\n' +
+        '    } else {\n' +
+        '      end = MathMin(end, this[kLength]);\n' +
+        '    }\n' +
+        '\n' +
+        '    contentType = `${contentType}`;\n' +
+        '    if (RegExpPrototypeExec(disallowedTypeCharacters, contentType) !== null) {\n' +
+        "      contentType = '';\n" +
+        '    } else {\n' +
+        '      contentType = StringPrototypeToLowerCase(contentType);\n' +
+        '    }\n' +
+        '\n' +
+        '    const span = MathMax(end - start, 0);\n' +
+        '\n' +
+        '    return createBlob(\n' +
+        '      this[kHandle].slice(start, start + span),\n' +
+        '      span,\n' +
+        '      contentType);\n' +
+        '  }\n' +
+        '\n' +
+        '  /**\n' +
+        '   * @returns {Promise<ArrayBuffer>}\n' +
+        '   */\n' +
+        '  arrayBuffer() {\n' +
+        '    if (!isBlob(this))\n' +
+        "      return PromiseReject(new ERR_INVALID_THIS('Blob'));\n" +
+        '\n' +
+        '    return arrayBuffer(this);\n' +
+        '  }\n' +
+        '\n' +
+        '  /**\n' +
+        '   * @returns {Promise<string>}\n' +
+        '   */\n' +
+        '  text() {\n' +
+        '    if (!isBlob(this))\n' +
+        "      return PromiseReject(new ERR_INVALID_THIS('Blob'));\n" +
+        '\n' +
+        '    dec ??= new TextDecoder();\n' +
+        '\n' +
+        '    return PromisePrototypeThen(\n' +
+        '      arrayBuffer(this),\n' +
+        '      (buffer) => dec.decode(buffer));\n' +
+        '  }\n' +
+        '\n' +
+        '  /**\n' +
+        '   * @returns {Promise<Uint8Array>}\n' +
+        '   */\n' +
+        '  bytes() {\n' +
+        '    if (!isBlob(this))\n' +
+        "      return PromiseReject(new ERR_INVALID_THIS('Blob'));\n" +
+        '\n' +
+        '    return PromisePrototypeThen(\n' +
+        '      arrayBuffer(this),\n' +
+        '      (buffer) => new Uint8Array(buffer));\n' +
+        '  }\n' +
+        '\n' +
+        '  /**\n' +
+        '   * @returns {ReadableStream}\n' +
+        '   */\n' +
+        '  stream() {\n' +
+        '    if (!isBlob(this))\n' +
+        "      throw new ERR_INVALID_THIS('Blob');\n" +
+        '\n' +
+        '    const reader = this[kHandle].getReader();\n' +
+        '    return new lazyReadableStream({\n' +
+        "      type: 'bytes',\n" +
+        '      start(c) {\n' +
+        '        // There really should only be one read at a time so using an\n' +
+        '        // array here is purely defensive.\n' +
+        '        this.pendingPulls = [];\n' +
+        '      },\n' +
+        '      pull(c) {\n' +
+        '        const { promise, resolve, reject } = PromiseWithResolvers();\n' +
+        '        this.pendingPulls.push({ resolve, reject });\n' +
+        '        const readNext = () => {\n' +
+        '          reader.pull((status, buffer) => {\n' +
+        '            // If pendingPulls is empty here, the stream had to have\n' +
+        "            // been canceled, and we don't really care about the result.\n" +
+        '            // We can simply exit.\n' +
+        '            if (this.pendingPulls.length === 0) {\n' +
+        '              return;\n' +
+        '            }\n' +
+        '            if (status === 0) {\n' +
+        '              // EOS\n' +
+        '              c.close();\n' +
+        '              // This is to signal the end for byob readers\n' +
+        '              // see https://streams.spec.whatwg.org/#example-rbs-pull\n' +
+        '              c.byobRequest?.respond(0);\n' +
+        '              const pending = this.pendingPulls.shift();\n' +
+        '              pending.resolve();\n' +
+        '              return;\n' +
+        '            } else if (status < 0) {\n' +
+        '              // The read could fail for many different reasons when reading\n' +
+        '              // from a non-memory resident blob part (e.g. file-backed blob).\n' +
+        '              // The error details the system error code.\n' +
+        "              const error = lazyDOMException('The blob could not be read', 'NotReadableError');\n" +
+        '              const pending = this.pendingPulls.shift();\n' +
+        '              c.error(error);\n' +
+        '              pending.reject(error);\n' +
+        '              return;\n' +
+        '            }\n' +
+        '            // ReadableByteStreamController.enqueue errors if we submit a 0-length\n' +
+        '            // buffer. We need to check for that here.\n' +
+        '            if (buffer !== undefined && buffer.byteLength !== 0) {\n' +
+        '              c.enqueue(new Uint8Array(buffer));\n' +
+        '            }\n' +
+        '            // We keep reading until we either reach EOS, some error, or we\n' +
+        '            // hit the flow rate of the stream (c.desiredSize).\n' +
+        '            queueMicrotask(() => {\n' +
+        '              if (c.desiredSize < 0) {\n' +
+        '                // A manual backpressure check.\n' +
+        '                if (this.pendingPulls.length !== 0) {\n' +
+        '                  // A case of waiting pull finished (= not yet canceled)\n' +
+        '                  const pending = this.pendingPulls.shift();\n' +
+        '                  pending.resolve();\n' +
+        '                }\n' +
+        '                return;\n' +
+        '              }\n' +
+        '              readNext();\n' +
+        '            });\n' +
+        '          });\n' +
+        '        };\n' +
+        '        readNext();\n' +
+        '        return promise;\n' +
+        '      },\n' +
+        '      cancel(reason) {\n' +
+        '        // Reject any currently pending pulls here.\n' +
+        '        for (const pending of this.pendingPulls) {\n' +
+        '          pending.reject(reason);\n' +
+        '        }\n' +
+        '        this.pendingPulls = [];\n' +
+        '      },\n' +
+        '    // We set the highWaterMark to 0 because we do not want the stream to\n' +
+        '    // start reading immediately on creation. We want it to wait until read\n' +
+        '    // is called.\n' +
+        '    }, new CountQueuingStrategy({ highWaterMark: 0 }));\n' +
+        '  }\n' +
+        '}'
+    },
+    validateStatus: '[function] function validateStatus(status) {\n' +
+      '    return status >= 200 && status < 300;\n' +
+      '  }',
+    headers: {
+      Accept: 'application/json, text/plain, */*',
+      'Content-Type': 'application/json',
+      'User-Agent': 'Hydra Launcher v3.7.6',
+      Authorization: 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJ4eTBOS2JKNSIsInNlc3Npb25JZCI6IlZnUFA3NzlnIiwic2NvcGUiOlsiKiJdLCJpYXQiOjE3NjcwMzc0MjAsImV4cCI6MTc2NzA0MTAyMH0.qPJUMd0rwIxh7xvAqJXg1_C8gWngJCpjptRBJ9Dg_uA',
+      'Content-Length': '39',
+      'Accept-Encoding': 'gzip, compress, deflate, br'
+    },
+    baseURL: 'https://hydra-api-us-east-1.losbroxas.org',
+    method: 'post',
+    url: '/download-sources',
+    data: '{"url":"https://fitgirl-repacks.site/"}',
+    allowAbsoluteUrls: true
+  },
+  code: 'ERR_BAD_REQUEST',
+  status: 400
+}
+[2025-12-29 16:48:32.727] [error] (renderer)     Failed to add download source: Error: Error invoking remote method 'addDownloadSource': AxiosError: Request failed with status code 400

@@ -1,0 +1,94 @@
+[2025-12-25 15:02:29.428] [info]  (main)         Acquired the lock
+[2025-12-25 15:02:29.500] [info]  (main)         Hydra Decky plugin not installed, skipping update check
+[2025-12-25 15:02:29.513] [info]  (main)         DownloadSourcesChecker.checkForChanges() called
+[2025-12-25 15:02:29.516] [info]  (main)         Reconnecting in 1s...
+[2025-12-25 15:02:29.518] [info]  (main)         Found 0 total games, 0 non-custom games
+[2025-12-25 15:02:29.518] [info]  (main)         No non-custom games found, skipping download sources check
+[2025-12-25 15:02:29.523] [info]  (main)         Checking for update
+[2025-12-25 15:02:29.535] [info]  (main)         Generated new staging user ID: 52c5b4a4-e286-5daf-b3d2-b65b95331897
+[2025-12-25 15:02:31.800] [info]  (main)         Update for version 3.7.6 is not available (latest version: 3.7.6, downgrade is disallowed).
+[2025-12-25 15:02:31.801] [info]  (main)         Check for updates result: [object Object]
+[2025-12-25 15:02:36.741] [info]  (main)         Checking for update
+[2025-12-25 15:02:38.383] [info]  (main)         Hydra Decky plugin not installed
+[2025-12-25 15:02:38.796] [info]  (renderer)     Initializing Hydra Resources
+[2025-12-25 15:02:39.956] [info]  (main)         Update for version 3.7.6 is not available (latest version: 3.7.6, downgrade is disallowed).
+[2025-12-25 15:02:39.956] [info]  (main)         Check for updates result: [object Object]
+[2025-12-25 15:02:42.940] [info]  (renderer)     [Featurebase SDK] Initializing SDK!
+[2025-12-25 15:03:07.688] [info]  (main)         Acquired the lock
+[2025-12-25 15:52:42.318] [info]  (main)         Checking for update
+[2025-12-25 15:52:43.418] [info]  (main)         Update for version 3.7.6 is not available (latest version: 3.7.6, downgrade is disallowed).
+[2025-12-25 15:52:43.419] [info]  (main)         Check for updates result: [object Object]
+[2025-12-25 17:55:11.612] [info]  (main)         Acquired the lock
+[2025-12-25 17:55:11.712] [info]  (main)         Hydra Decky plugin not installed, skipping update check
+[2025-12-25 17:55:11.736] [info]  (main)         DownloadSourcesChecker.checkForChanges() called
+[2025-12-25 17:55:11.740] [info]  (main)         Reconnecting in 1s...
+[2025-12-25 17:55:11.742] [info]  (main)         Found 0 total games, 0 non-custom games
+[2025-12-25 17:55:11.743] [info]  (main)         No non-custom games found, skipping download sources check
+[2025-12-25 17:55:11.763] [info]  (main)         Checking for update
+[2025-12-25 17:55:12.648] [info]  (main)         Checking for update (already in progress)
+[2025-12-25 17:55:12.680] [info]  (main)         Update for version 3.7.6 is not available (latest version: 3.7.6, downgrade is disallowed).
+[2025-12-25 17:55:12.680] [info]  (main)         Check for updates result: [object Object]
+[2025-12-25 17:55:12.680] [info]  (main)         Check for updates result: [object Object]
+[2025-12-25 17:55:12.883] [info]  (renderer)     Initializing Hydra Resources
+[2025-12-25 17:55:13.582] [info]  (main)         Hydra Decky plugin not installed
+[2025-12-25 17:55:14.479] [info]  (renderer)     [Featurebase SDK] Initializing SDK!
+[2025-12-25 17:57:35.171] [info]  (main)         Acquired the lock
+[2025-12-25 17:58:18.724] [info]  (main)         Acquired the lock
+[2025-12-25 17:58:29.658] [info]  (main)         Acquired the lock
+[2025-12-25 17:59:37.088] [info]  (main)         Acquired the lock
+[2025-12-25 17:59:37.159] [info]  (main)         Hydra Decky plugin not installed, skipping update check
+[2025-12-25 17:59:37.172] [info]  (main)         DownloadSourcesChecker.checkForChanges() called
+[2025-12-25 17:59:37.176] [info]  (main)         Reconnecting in 1s...
+[2025-12-25 17:59:37.178] [info]  (main)         Found 0 total games, 0 non-custom games
+[2025-12-25 17:59:37.178] [info]  (main)         No non-custom games found, skipping download sources check
+[2025-12-25 17:59:37.191] [info]  (main)         Checking for update
+[2025-12-25 17:59:37.974] [info]  (main)         Checking for update (already in progress)
+[2025-12-25 17:59:38.267] [info]  (main)         Update for version 3.7.6 is not available (latest version: 3.7.6, downgrade is disallowed).
+[2025-12-25 17:59:38.267] [info]  (main)         Check for updates result: [object Object]
+[2025-12-25 17:59:38.267] [info]  (main)         Check for updates result: [object Object]
+[2025-12-25 17:59:38.984] [info]  (main)         Hydra Decky plugin not installed
+[2025-12-25 17:59:38.990] [info]  (renderer)     Initializing Hydra Resources
+[2025-12-25 17:59:41.029] [info]  (renderer)     [Featurebase SDK] Initializing SDK!
+[2025-12-25 18:00:11.594] [info]  (main)         Acquired the lock
+[2025-12-25 18:00:11.660] [info]  (main)         Hydra Decky plugin not installed, skipping update check
+[2025-12-25 18:00:11.672] [info]  (main)         DownloadSourcesChecker.checkForChanges() called
+[2025-12-25 18:00:11.674] [info]  (main)         Reconnecting in 1s...
+[2025-12-25 18:00:11.676] [info]  (main)         Found 0 total games, 0 non-custom games
+[2025-12-25 18:00:11.676] [info]  (main)         No non-custom games found, skipping download sources check
+[2025-12-25 18:00:11.688] [info]  (main)         Checking for update
+[2025-12-25 18:00:14.513] [info]  (main)         Checking for update (already in progress)
+[2025-12-25 18:00:15.694] [info]  (renderer)     Initializing Hydra Resources
+[2025-12-25 18:00:16.041] [info]  (main)         Hydra Decky plugin not installed
+[2025-12-25 18:00:17.241] [info]  (main)         Update for version 3.7.6 is not available (latest version: 3.7.6, downgrade is disallowed).
+[2025-12-25 18:00:17.242] [info]  (main)         Check for updates result: [object Object]
+[2025-12-25 18:00:17.242] [info]  (main)         Check for updates result: [object Object]
+[2025-12-25 18:00:19.008] [info]  (renderer)     [Featurebase SDK] Initializing SDK!
+[2025-12-25 18:02:19.002] [info]  (main)         Acquired the lock
+[2025-12-25 18:02:19.072] [info]  (main)         Hydra Decky plugin not installed, skipping update check
+[2025-12-25 18:02:19.084] [info]  (main)         DownloadSourcesChecker.checkForChanges() called
+[2025-12-25 18:02:19.088] [info]  (main)         Reconnecting in 1s...
+[2025-12-25 18:02:19.090] [info]  (main)         Found 0 total games, 0 non-custom games
+[2025-12-25 18:02:19.090] [info]  (main)         No non-custom games found, skipping download sources check
+[2025-12-25 18:02:19.103] [info]  (main)         Checking for update
+[2025-12-25 18:02:19.937] [info]  (main)         Checking for update (already in progress)
+[2025-12-25 18:02:20.753] [info]  (main)         Hydra Decky plugin not installed
+[2025-12-25 18:02:20.761] [info]  (renderer)     Initializing Hydra Resources
+[2025-12-25 18:02:21.129] [info]  (main)         Update for version 3.7.6 is not available (latest version: 3.7.6, downgrade is disallowed).
+[2025-12-25 18:02:21.129] [info]  (main)         Check for updates result: [object Object]
+[2025-12-25 18:02:21.130] [info]  (main)         Check for updates result: [object Object]
+[2025-12-25 18:02:22.431] [info]  (renderer)     [Featurebase SDK] Initializing SDK!
+[2025-12-27 12:17:49.764] [info]  (main)         Acquired the lock
+[2025-12-27 12:17:49.864] [info]  (main)         Hydra Decky plugin not installed, skipping update check
+[2025-12-27 12:17:49.889] [info]  (main)         DownloadSourcesChecker.checkForChanges() called
+[2025-12-27 12:17:49.894] [info]  (main)         Reconnecting in 1s...
+[2025-12-27 12:17:49.896] [info]  (main)         Found 0 total games, 0 non-custom games
+[2025-12-27 12:17:49.897] [info]  (main)         No non-custom games found, skipping download sources check
+[2025-12-27 12:17:49.918] [info]  (main)         Checking for update
+[2025-12-27 12:17:51.079] [info]  (main)         Checking for update (already in progress)
+[2025-12-27 12:17:51.193] [info]  (main)         Update for version 3.7.6 is not available (latest version: 3.7.6, downgrade is disallowed).
+[2025-12-27 12:17:51.194] [info]  (main)         Check for updates result: [object Object]
+[2025-12-27 12:17:51.194] [info]  (main)         Check for updates result: [object Object]
+[2025-12-27 12:17:51.849] [info]  (main)         Hydra Decky plugin not installed
+[2025-12-27 12:17:52.276] [info]  (renderer)     Initializing Hydra Resources
+[2025-12-27 12:17:53.225] [info]  (renderer)     [Featurebase SDK] Initializing SDK!
+[2025-12-27 12:51:57.333] [info]  (main)         Acquired the lock

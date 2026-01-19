@@ -1,0 +1,32 @@
+[    0,0129] Loaded translation file for language pt-BR
+[    0,0132] PCSX2 v2.5.399
+[    0,0132] Savestate version: 0x9a550000
+[    0,0132] 
+[    0,0132] 
+[    0,0132] Host Machine Init:
+[    0,0133]   Operating System = Arch Linux rolling
+[    0,0133]   Available RAM    = 11581 MB (11.31 GB)
+[    0,0133]   Physical RAM     = 15943 MB (15.57 GB)
+[    0,0133] 
+[    0,0133]   Processor        = Intel Core i5-3470
+[    0,0133]   Core Count       = 4 cores
+[    0,0133]   Thread Count     = 4 threads
+[    0,0133]   Cluster Count    = 1 clusters
+[    0,0133] CPU Extensions Detected:
+[    0,0133]   AVX
+[    0,0133] 
+[    0,0156] SDLInputSource: Using Controller DB from resources.
+[    0,1770] Scanning /home/gabriel/Documentos/ROMS/PS2 (recursively)
+[    0,1804] We're a tagged commit, but not running from an AppImage. Disabling automatic updater.
+[    0,1808] Scanning /home/gabriel/Documentos (recursively)
+[    0,2366] SDLInputSource: 720 gamepad mappings are loaded.
+[    5,1073] We're a tagged commit, but not running from an AppImage. Disabling automatic updater.
+[    5,1158] BIOS Found: Europe  v01.60(04/10/2001)  Console 20011004-175839
+[    5,1176] BIOS Found: Europe  v02.00(14/06/2004)  Console 20040614-100914
+[    5,1370] BIOS Found: Japan   v01.00(17/01/2000)  Console 20000117-050310
+[    5,1377] BIOS Found: USA     v01.60(07/02/2002)  Console 20020207-164243
+[    5,2631] Using Vulkan GPU 'llvmpipe (LLVM 21.1.6, 256 bits)' for automatic renderer check.
+[    5,2631] Not using Vulkan for software renderer.
+[   17,3917] Applying settings...
+[   17,3921] Applying settings...
+[   20,7325] Releasing host memory for virtual systems...

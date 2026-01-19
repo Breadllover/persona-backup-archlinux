@@ -1,0 +1,18 @@
+# settings
+
+(GimpGegl-gimp-colorize-config "2025-12-31 12:11:35"
+    (time 1767193895)
+    (hue 0.81570988893508911)
+    (saturation 1)
+    (lightness 0)
+    (color
+        (color "HSV float" 12 "\135\322P\77\0\0\200\77\0\0\200\77" 0)))
+(GimpGegl-gimp-colorize-config "2025-12-31 12:10:28"
+    (time 1767193828)
+    (hue 0.88367867469787598)
+    (saturation 1)
+    (lightness 0)
+    (color
+        (color "HSV float" 12 "\304\70b\77\0\0\200\77\0\0\200\77" 0)))
+
+# end of settings

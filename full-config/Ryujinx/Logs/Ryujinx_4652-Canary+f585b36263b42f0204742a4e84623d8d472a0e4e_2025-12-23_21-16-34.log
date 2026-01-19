@@ -1,0 +1,37 @@
+00:00:00.138 |I| Configuration LogValueChange: ResScale set to: 1
+00:00:00.162 |I| Configuration LogValueChange: ResScaleCustom set to: 1
+00:00:00.163 |I| Configuration LogValueChange: MaxAnisotropy set to: -1
+00:00:00.164 |I| Configuration LogValueChange: AspectRatio set to: Fixed16x9
+00:00:00.280 |E| Gpu : Error querying Vulkan devices: Unexpected API error "ErrorInitializationFailed".
+00:00:00.282 |I| Configuration LogValueChange: GraphicsBackend set to: OpenGl
+00:00:00.283 |I| Configuration LogValueChange: PreferredGpu set to: 
+00:00:00.288 |I| Configuration LogValueChange: Language set to: AmericanEnglish
+00:00:00.289 |I| Configuration LogValueChange: Region set to: USA
+00:00:00.289 |I| Configuration LogValueChange: TimeZone set to: UTC
+00:00:00.290 |I| Configuration LogValueChange: EnableDockedMode set to: True
+00:00:00.305 |I| Configuration LogValueChange: CustomVSyncInterval set to: 120
+00:00:00.305 |I| Configuration LogValueChange: EnableShaderCache set to: True
+00:00:00.305 |I| Configuration LogValueChange: EnableMacroHLE set to: True
+00:00:00.307 |I| Configuration LogValueChange: ScalingFilterLevel set to: 80
+00:00:00.307 |I| Configuration LogValueChange: EnablePtc set to: True
+00:00:00.307 |I| Configuration LogValueChange: EnableFsIntegrityChecks set to: True
+00:00:00.310 |I| Configuration LogValueChange: AudioBackend set to: SDL3
+00:00:00.310 |I| Configuration LogValueChange: AudioVolume set to: 1
+00:00:00.314 |I| Configuration LogValueChange: MemoryManagerMode set to: HostMappedUnsafe
+00:00:00.315 |I| Configuration LogValueChange: UseHypervisor set to: True
+00:00:00.315 |I| Configuration LogValueChange: LdnPassphrase set to: 
+00:00:00.315 |I| Configuration LogValueChange: LdnServer set to: 
+00:00:00.322 |I| Configuration LogValueChange: GdbStubPort set to: 55555
+00:00:00.739 |W| Application GetActualScaleFactor: Couldn't determine monitor DPI: Wayland not yet supported
+00:00:00.740 |N| Application PrintSystemInfo:    ___                 __    _              
+00:00:00.740 |N| Application PrintSystemInfo:   / _ \  __ __ __ __  / /   (_)  ___   ___ _
+00:00:00.740 |N| Application PrintSystemInfo:  / , _/ / // // // / / _ \ / /  / _ \ / _ `/
+00:00:00.740 |N| Application PrintSystemInfo: /_/|_|  \_, / \_,_/ /_.__//_/  /_//_/ \_, / 
+00:00:00.740 |N| Application PrintSystemInfo:        /___/                         /___/  
+00:00:00.740 |N| Application PrintSystemInfo: Ryujinx Version: 4652-Canary+f585b36263b42f0204742a4e84623d8d472a0e4e
+00:00:00.740 |N| Application PrintSystemInfo: .NET Runtime: .NET 10.0.0
+00:00:00.749 |N| Application PrintSystemInfo: Operating System: Arch Linux (X64)
+00:00:00.749 |N| Application PrintSystemInfo: CPU: Intel(R) Core(TM) i5-3470 CPU @ 3.20GHz ; 4 logical
+00:00:00.756 |N| Application PrintSystemInfo: RAM: Total 15.6 GiB ; Available 14.6 GiB
+00:00:00.761 |N| Application PrintSystemInfo: Logs Enabled: Info, Warning, Error, Guest, Stub
+00:00:00.762 |N| Application PrintSystemInfo: Launch Mode: UserProfile

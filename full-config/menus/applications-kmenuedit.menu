@@ -1,0 +1,39 @@
+<!DOCTYPE Menu PUBLIC '-//freedesktop//DTD Menu 1.0//EN' 'http://www.freedesktop.org/standards/menu-spec/menu-1.0.dtd'>
+<Menu>
+ <Menu>
+  <Name>Games</Name>
+  <Layout>
+   <Merge type="files"/>
+   <Filename>Emuladores.desktop</Filename>
+   <Merge type="menus"/>
+   <Menuname>Arcade</Menuname>
+   <Menuname>Card</Menuname>
+   <Menuname>Logic</Menuname>
+   <Menuname>Board</Menuname>
+   <Menuname>Kidsgames</Menuname>
+   <Menuname>TacticStrategy</Menuname>
+   <Filename>dolphin-emu.desktop</Filename>
+   <Filename>dosbox.desktop</Filename>
+   <Filename>PCSX2.desktop</Filename>
+   <Filename>PPSSPPQt.desktop</Filename>
+   <Filename>PPSSPPSDL.desktop</Filename>
+   <Filename>com.libretro.RetroArch.desktop</Filename>
+   <Filename>ryujinx.desktop</Filename>
+   <Filename>org.scummvm.scummvm.desktop</Filename>
+   <Filename>snes9x-gtk.desktop</Filename>
+   <Filename>stella.desktop</Filename>
+  </Layout>
+  <Include>
+   <Filename>Emuladores.desktop</Filename>
+  </Include>
+  <Exclude>
+   <Filename>EMULADORES.desktop</Filename>
+  </Exclude>
+ </Menu>
+ <Menu>
+  <Name>.hidden</Name>
+  <Include>
+   <Filename>EMULADORES.desktop</Filename>
+  </Include>
+ </Menu>
+</Menu>

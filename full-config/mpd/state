@@ -1,0 +1,122 @@
+sw_volume: 100
+audio_device_state:1:pulse audio
+state: pause
+current: 6
+time: 100.62
+random: 1
+repeat: 0
+single: 0
+consume: 0
+crossfade: 0
+mixrampdb: 0
+mixrampdelay: -1
+lastloadedplaylist: 
+playlist_begin
+0:{list-title}/Flor de Tangerina.mp3
+1:{list-title}/Sou Eu de Novo.mp3
+2:{list-title}/Wild Side.mp3
+3:{list-title}/Krl, Cade Meu Pa.mp3
+4:{list-title}/PAPOCO DE 40TÃO.mp3
+5:{list-title}/Orgulho.mp3
+6:{list-title}/Full Moon Full Life.mp3
+7:{list-title}/Mundo Invertido.mp3
+8:{list-title}/Verdadeiro Ouriço.mp3
+9:{list-title}/独白 - カンザキイオリ Remix.mp3
+10:{list-title}/O Conto da Princesa Kaguya.mp3
+11:{list-title}/Espirito Indomável.mp3
+12:{list-title}/Vulgo Zumbi.mp3
+13:{list-title}/Sucumba.mp3
+14:{list-title}/Chapei (Kaleb).mp3
+15:{list-title}/Genki Dama (Goku).mp3
+16:{list-title}/Cosmicamente Ilimitado (Saitama vs Garou Cósmico).mp3
+17:{list-title}/Hai Yorokonde.mp3
+18:{list-title}/EI MAKIMA!! VAI TOMA NO C#.mp3
+19:{list-title}/Ciclos Banais.mp3
+20:{list-title}/Lágrimas e Cinzas.mp3
+21:{list-title}/Inferno de Lixo.mp3
+22:{list-title}/Crepúsculo dos Heróis.mp3
+23:{list-title}/Maré.mp3
+24:{list-title}/Noite Serena.mp3
+25:{list-title}/Arde Outra Vez.mp3
+26:{list-title}/Dinero.mp3
+27:{list-title}/O Mais Fraco.mp3
+28:{list-title}/Redento.mp3
+29:{list-title}/Hipnose.mp3
+30:{list-title}/Veneno Tão Cruel.mp3
+31:{list-title}/Aposta Alta.mp3
+32:{list-title}/Break Out Of....mp3
+33:{list-title}/Dance!.mp3
+34:{list-title}/快啖ノススメ.mp3
+35:{list-title}/Laços de Sangue.mp3
+36:{list-title}/Fala a Verdade para Ele.mp3
+37:{list-title}/ダーリン.mp3
+38:{list-title}/Backlight.mp3
+39:{list-title}/Fleeting Lullaby.mp3
+40:{list-title}/Laços de Vingança.mp3
+41:{list-title}/Joias da Família.mp3
+42:{list-title}/Laços de Redenção.mp3
+43:{list-title}/Nunca Paro.mp3
+44:{list-title}/Primavera.mp3
+45:{list-title}/Falling Behind.mp3
+46:{list-title}/巌戸台分寮.mp3
+47:{list-title}/Eu não trepo mas eu chupo.mp3
+48:{list-title}/Mulher Psicopata.mp3
+49:{list-title}/Number One (vocal ver.).mp3
+50:{list-title}/Number One - Bankai.mp3
+51:{list-title}/It's Going Down Now.mp3
+52:{list-title}/Life Will Change.mp3
+53:{list-title}/チンチロリズム.mp3
+54:{list-title}/Flor de Tangerina.mp3
+55:{list-title}/Sou Eu de Novo.mp3
+56:{list-title}/Wild Side.mp3
+57:{list-title}/Krl, Cade Meu Pa.mp3
+58:{list-title}/PAPOCO DE 40TÃO.mp3
+59:{list-title}/Orgulho.mp3
+60:{list-title}/Full Moon Full Life.mp3
+61:{list-title}/Mundo Invertido.mp3
+62:{list-title}/Verdadeiro Ouriço.mp3
+63:{list-title}/独白 - カンザキイオリ Remix.mp3
+64:{list-title}/O Conto da Princesa Kaguya.mp3
+65:{list-title}/Espirito Indomável.mp3
+66:{list-title}/Vulgo Zumbi.mp3
+67:{list-title}/Sucumba.mp3
+68:{list-title}/Chapei (Kaleb).mp3
+69:{list-title}/Genki Dama (Goku).mp3
+70:{list-title}/Cosmicamente Ilimitado (Saitama vs Garou Cósmico).mp3
+71:{list-title}/Hai Yorokonde.mp3
+72:{list-title}/EI MAKIMA!! VAI TOMA NO C#.mp3
+73:{list-title}/Ciclos Banais.mp3
+74:{list-title}/Lágrimas e Cinzas.mp3
+75:{list-title}/Inferno de Lixo.mp3
+76:{list-title}/Crepúsculo dos Heróis.mp3
+77:{list-title}/Maré.mp3
+78:{list-title}/Noite Serena.mp3
+79:{list-title}/Arde Outra Vez.mp3
+80:{list-title}/Dinero.mp3
+81:{list-title}/O Mais Fraco.mp3
+82:{list-title}/Redento.mp3
+83:{list-title}/Hipnose.mp3
+84:{list-title}/Veneno Tão Cruel.mp3
+85:{list-title}/Aposta Alta.mp3
+86:{list-title}/Break Out Of....mp3
+87:{list-title}/Dance!.mp3
+88:{list-title}/快啖ノススメ.mp3
+89:{list-title}/Laços de Sangue.mp3
+90:{list-title}/Fala a Verdade para Ele.mp3
+91:{list-title}/ダーリン.mp3
+92:{list-title}/Backlight.mp3
+93:{list-title}/Fleeting Lullaby.mp3
+94:{list-title}/Laços de Vingança.mp3
+95:{list-title}/Joias da Família.mp3
+96:{list-title}/Laços de Redenção.mp3
+97:{list-title}/Nunca Paro.mp3
+98:{list-title}/Primavera.mp3
+99:{list-title}/Falling Behind.mp3
+100:{list-title}/巌戸台分寮.mp3
+101:{list-title}/Eu não trepo mas eu chupo.mp3
+102:{list-title}/Mulher Psicopata.mp3
+103:{list-title}/Number One (vocal ver.).mp3
+104:{list-title}/Number One - Bankai.mp3
+105:{list-title}/It's Going Down Now.mp3
+106:{list-title}/Life Will Change.mp3
+playlist_end

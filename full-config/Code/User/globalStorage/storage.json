@@ -1,0 +1,55 @@
+{
+    "telemetry.sqmId": "",
+    "telemetry.machineId": "08c22f8ced57726696f0e0e5098b00c12b4e2d5873d8c894d64eb22d4368f02e",
+    "telemetry.devDeviceId": "822fa3b8-3eb0-4c93-98af-781c4dbe1e42",
+    "backupWorkspaces": {
+        "workspaces": [],
+        "folders": [],
+        "emptyWindows": [
+            {
+                "backupFolder": "1766532062106"
+            }
+        ]
+    },
+    "windowControlHeight": 35,
+    "profileAssociations": {
+        "workspaces": {},
+        "emptyWindows": {
+            "1766532062106": "__default__profile__"
+        }
+    },
+    "windowsState": {
+        "lastActiveWindow": {
+            "backupPath": "/home/gabriel/.config/Code/Backups/1766532062106",
+            "uiState": {
+                "mode": 3,
+                "display": 62,
+                "width": 794,
+                "height": 892,
+                "x": 4,
+                "y": 4
+            }
+        },
+        "openedWindows": []
+    },
+    "theme": "vs-dark",
+    "themeBackground": "#1f1f1f",
+    "windowSplash": {
+        "zoomLevel": 0,
+        "baseTheme": "vs-dark",
+        "colorInfo": {
+            "foreground": "#cccccc",
+            "background": "#1f1f1f",
+            "editorBackground": "#1f1f1f",
+            "titleBarBackground": "#181818",
+            "titleBarBorder": "#2b2b2b",
+            "activityBarBackground": "#181818",
+            "activityBarBorder": "#2b2b2b",
+            "sideBarBackground": "#181818",
+            "sideBarBorder": "#2b2b2b",
+            "statusBarBackground": "#181818",
+            "statusBarBorder": "#2b2b2b",
+            "statusBarNoFolderBackground": "#1f1f1f"
+        }
+    }
+}

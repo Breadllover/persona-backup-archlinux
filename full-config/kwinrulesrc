@@ -1,0 +1,7 @@
+[098ca70d-ba28-4933-958d-37730e04f082]
+Description=Configurações de nova janela
+wmclassmatch=1
+
+[General]
+count=1
+rules=098ca70d-ba28-4933-958d-37730e04f082

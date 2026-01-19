@@ -1,0 +1,12 @@
+[2025-12-25 15:02:29.516] [warn]  (main)         WS disconnected due to auth-failed
+[2025-12-25 15:02:30.518] [warn]  (main)         WS disconnected due to auth-failed
+[2025-12-25 17:55:11.740] [warn]  (main)         WS disconnected due to auth-failed
+[2025-12-25 17:55:12.742] [warn]  (main)         WS disconnected due to auth-failed
+[2025-12-25 17:59:37.176] [warn]  (main)         WS disconnected due to auth-failed
+[2025-12-25 17:59:38.178] [warn]  (main)         WS disconnected due to auth-failed
+[2025-12-25 18:00:11.674] [warn]  (main)         WS disconnected due to auth-failed
+[2025-12-25 18:00:12.676] [warn]  (main)         WS disconnected due to auth-failed
+[2025-12-25 18:02:19.087] [warn]  (main)         WS disconnected due to auth-failed
+[2025-12-25 18:02:20.089] [warn]  (main)         WS disconnected due to auth-failed
+[2025-12-27 12:17:49.893] [warn]  (main)         WS disconnected due to auth-failed
+[2025-12-27 12:17:50.895] [warn]  (main)         WS disconnected due to auth-failed

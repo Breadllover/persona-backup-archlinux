@@ -1,0 +1,6 @@
+videoproc_audiodev = "front:CARD=PCH,DEV=0"
+videoproc_capture_mode = "alternate"
+videoproc_capture_resolution = "160x120"
+videoproc_frame_times = "Off"
+videoproc_output_mode = "progressive"
+videoproc_videodev = "dummy"

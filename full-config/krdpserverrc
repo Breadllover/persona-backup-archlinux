@@ -1,0 +1,3 @@
+[General]
+Certificate=/home/gabriel/.local/share/krdpserver/krdp.crt
+CertificateKey=/home/gabriel/.local/share/krdpserver/krdp.key

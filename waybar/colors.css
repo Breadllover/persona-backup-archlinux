@@ -1,0 +1,9 @@
+@define-color module-bg rgba(8, 8, 11, 0.9);
+@define-color tooltip-bg rgba(8, 8, 11, 1);
+@define-color inactive #1e3a8a;
+@define-color fg #7dd3fc;
+@define-color workspace-fg #7dd3fc;
+@define-color red #7dd3fc;
+@define-color blue #7dd3fc;
+@define-color yellow #7dd3fc;
+@define-color green #7dd3fc;

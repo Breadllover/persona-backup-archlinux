@@ -1,0 +1,120 @@
+# ▄▄▌ ▐ ▄▌▪   ▐ ▄ ·▄▄▄▄  ▄▄▌ ▐ ▄▌    ▄▄▄  ▄• ▄▌▄▄▌  ▄▄▄ ..▄▄ · 
+# ██· █▌▐███ •█▌▐███▪ ██ ██· █▌▐█    ▀▄ █·█▪██▌██•  ▀▄.▀·▐█ ▀. 
+# ██▪▐█▐▐▌▐█·▐█▐▐▌▐█· ▐█▌██▪▐█▐▐▌    ▐▀▀▄ █▌▐█▌██▪  ▐▀▀▪▄▄▀▀▀█▄
+# ▐█▌██▐█▌▐█▌██▐█▌██. ██ ▐█▌██▐█▌    ▐█•█▌▐█▄█▌▐█▌▐▌▐█▄▄▌▐█▄▪▐█
+#  ▀▀▀▀ ▀▪▀▀▀▀▀ █▪▀▀▀▀▀•  ▀▀▀▀ ▀▪    .▀  ▀ ▀▀▀ .▀▀▀  ▀▀▀  ▀▀▀▀ 
+
+# https://wiki.hyprland.org/Configuring/Window-Rules/
+
+windowrulev2 = float, class:^(^(Font)$ Manager)$
+windowrulev2 = float, class:^(^(DevToolsApp)$)$
+windowrulev2 = float, class:^(^(Volume)$ Control)$
+windowrulev2 = float, class:^(^(Qalculate!)$)$
+windowrulev2=float,class:^(blueman-manager)$
+windowrulev2=float,class:^(blueman-services)$
+windowrulev2=float,class:^(nwg-look)$
+windowrulev2=float,class:^(rog-control-center)$
+windowrulev2=float,class:^(org.qbittorrent.qBittorrent)$
+windowrulev2=float,class:^(kvantummanager)$
+windowrulev2=float,class:^(xfce-polkit)$
+windowrulev2=float,class:^(org.polymc.PolyMC)$
+windowrulev2=float,class:^(engrampa)$
+windowrulev2=float,class:^(nm-connection-editor)$
+windowrulev2=float,class:^(spotify)$
+windowrulev2=float,class:^(Notion)$
+windowrulev2=float,class:^(system-config-printer)$
+windowrulev2=float,class:^(net.lutris.Lutris)$
+windowrulev2=float,class:^(org.bleachbit.BleachBit)$
+windowrulev2=float,class:^(vlc)$
+windowrulev2=float,class:^(exo-desktop-item-edit)$
+windowrulev2=float,class:^(xdg-desktop-portal-gtk)$
+windowrulev2=float,class:^(flameshot)$
+windowrulev2=float,class:^(org.gnome.eog)$
+windowrulev2=float,class:^(qt6ct)$
+windowrulev2=float,class:^(org.gnome.seahorse.Application)$
+
+# Arduino ide file manager menu (native wayland)
+windowrulev2=float,class:^(electron,title:(^$))$
+windowrulev2=float,class:^(electron,title:(Save)$ sketch folder as...)
+
+# Winetricks
+windowrule = float, class:^(zenity,)$ title:^(Winetricks -)(.*)
+windowrule = float, class:^(zenity,)$ title:winetricks
+
+# Telegram
+# windowrule = fullscreen, class:^(org.telegram.desktop)$
+windowrule = float,class:^(org.telegram.desktop,title:^(Media)$ viewer)
+
+# Stayfocused
+windowrulev2 = stayfocused, class:^(^(xfce-polkit)$)$
+windowrulev2 = stayfocused, class:^(^(blueman-manager)$,)$ title:^(Rename device)$
+# windowrulev2=stayfocused,title:^(Open Workspace from File)$,class:^(codium)$
+# windowrulev2=stayfocused,title:^(Open Folder)$,class:^(codium)$
+# windowrulev2=stayfocused,title:^(Open File)$,class:^(codium)$
+# windowrulev2=stayfocused,title:^(Add Folder to Workspace)$,class:^(codium)$
+
+# Thunar
+windowrule = float,                                             class:^(thunar)$
+windowrule = float,         title:^(File Operation Progress)$,  class:^(thunar)$
+windowrule = float,         title:^(Rename)(.*)$,               class:^(thunar)$
+windowrule = stayfocused,   title:^(Rename)(.*)$,               class:^(thunar)$
+windowrule = stayfocused,   title:^(Create Document from)(.*)$, class:^(thunar)$
+windowrule = stayfocused,   title:^(New)(.*)(...)$,             class:^(thunar)$
+windowrule = stayfocused,   title:^(Create New Folder)$,        class:^(thunar)$
+windowrule = move 1425 906, title:^(File Operation Progress)$,  class:^(thunar)$ # Moves thunar progress message to the right bottom
+windowrule = move 662  443, title:^(Attention)$,                class:^(thunar)$ # Moves thunar "Attention" dialogue to center 
+
+windowrule = size 1000 500,class:^(rog-control-center)$
+windowrule = size 1340 750,title:^(Lutris)$,class:^(net.lutris.Lutris)$
+windowrule = size 900 600, title:^(DevToolsApp)$
+windowrule = size 900 500, class:^(org.gnome.seahorse.Application)$
+windowrule = size 900 600, class:^(org.polymc.PolyMC)$
+windowrule = size 900 500, class:^(nwg-look)$
+
+windowrulev2=move 50%  15%, title:^(DevToolsApp)$
+
+# Alacritty
+windowrule = opacity 0.9 0.8,       class:^(Alacritty)$
+windowrule = bordersize 2 override, class:^(Alacritty)$
+
+# Zen
+windowrule = float,                 title:Library,            class:^(^(zen)(.*)$)$
+windowrule = size 390 220,          title:Picture-in-Picture, class:^(^(zen)(.*)$)$
+windowrule = move 79% 6%,           title:Picture-in-Picture, class:^(^(zen)(.*)$)$
+windowrule = float,                 title:Picture-in-Picture, class:^(^(zen)(.*)$)$
+windowrule = noinitialfocus,        title:Picture-in-Picture, class:^(^(zen)(.*)$)$
+windowrule = pin,                   title:Picture-in-Picture, class:^(^(zen)(.*)$)$
+windowrule = bordersize 2 override, title:Picture-in-Picture, class:^(^(zen)(.*)$)$
+
+# Games
+windowrule = fullscreen, title:^(Forza Horizon 4), class:^(^(steam_app_)(.*)$)$
+windowrule = fullscreen, title:^(Geometry Dash),   class:^(^(steam_app_)(.*)$)$
+windowrule = fullscreen, title:^(House Flipper 2), class:^(^(steam_app_)(.*)$)$
+
+# Tags
+windowrule = float,                 tag:float
+windowrule = opacity 1 override,    tag:opaque
+windowrule = bordersize 2 override, tag:bordered
+
+# Misc
+windowrule = noanim,         class:^(flameshot)$
+windowrule = persistentsize, class:^(Alacritty)$
+windowrule = persistentsize, class:^(io.missioncenter.MissionCenter)$
+windowrule = persistentsize, class:^(qt6ct)$
+windowrule = persistentsize, class:^(Notion)$
+
+# Layers
+layerrule = animation slide right, swaync-control-center
+layerrule = animation slide, rofi
+
+layerrule = noanim, swww-daemon
+layerrule = noanim, selection
+
+# Make the window float
+windowrulev2 = float, class:^(^((floating_btop))$)$
+
+# Define o tamanho para 50% da largura e 50% da altura da tela
+windowrulev2 = size 50% 50%, class:^(^((floating_btop))$)$
+
+# Garante que ela abra sempre no centro da tela
+windowrulev2 = center, class:^(^((floating_btop))$)$

@@ -1,0 +1,31 @@
+game:
+  exe: /home/gabriel/Games/Persona 4 Golden/P4G.exe
+  prefix: /home/gabriel/Documentos/ROMS/PERSONA/PERSONA 4 GOLDEN
+  working_dir: /home/gabriel/Documentos/ROMS/PERSONA/PERSONA 4 GOLDEN
+game_slug: persona-4-golden-fitgirl-repack
+name: Persona 4 Golden [FitGirl Repack]
+script:
+  files:
+  - setupfile: "N/A:<b>Selecione arquivo de instala\xE7\xE3o</b>"
+  game:
+    exe: _xXx_AUTO_WIN32_xXx_
+    prefix: $GAMEDIR
+  installer:
+  - task:
+      arch: win64
+      env:
+        LC_ALL: ''
+      executable: /home/gabriel/Games/Persona 4 Golden [FitGirl Repack]/setup.exe
+      prefix: /home/gabriel/Documentos/ROMS/PERSONA/PERSONA 4 GOLDEN
+      wine_path: /home/gabriel/.local/share/lutris/runners/wine/wine-ge-8-26-x86_64/bin/wine
+  system:
+    env:
+      LC_ALL: ''
+slug: persona-4-golden-fitgirl-repack-setup
+system:
+  env:
+    LC_ALL: ''
+version: Selecionar arquivo
+wine:
+  d3d_extras: true
+  version: wine-ge-8-26-x86_64

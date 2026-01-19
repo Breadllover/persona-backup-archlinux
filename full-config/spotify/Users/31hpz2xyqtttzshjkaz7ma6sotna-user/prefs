@@ -1,0 +1,3 @@
+audio.play_bitrate_non_metered_migrated=true
+connect.dial_devices="[{\"address\":\"192.168.1.104\",\"app_state\":\"MISSING\",\"created_timestamp\":1767357627,\"device_id\":\"deadbeef-dead-beef-dead-44d878c68494\",\"dial_location_url\":\"http://192.168.1.104:56790/dd.xml\",\"display_name\":\"TV_8494\",\"last_seen\":1767357687,\"manufacturer\":\"THOMSON Inc.\",\"model_name\":\"SMART_TV\",\"product_cap\":\"\",\"public_ip\":\"200.152.21.80\",\"wol\":{\"all_interfaces\":false,\"delay_ms\":250,\"mac\":\"44d878c68494\",\"port\":9,\"retries\":80}}]"
+connect.mdns_devices="[]"

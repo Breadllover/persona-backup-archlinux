@@ -1,0 +1,5 @@
+2025-12-24 09:16:51.381 [info] Started local extension host with pid 1852.
+2025-12-24 09:16:52.718 [info] MCP Registry configured: https://api.mcp.github.com
+2025-12-24 09:16:52.777 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2025-12-24 09:16:55.018 [info] [perf] Render performance baseline is 34ms
+2025-12-24 09:16:59.438 [error] lock() request could not be registered.: InvalidStateError: lock() request could not be registered.

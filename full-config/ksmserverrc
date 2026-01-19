@@ -1,0 +1,20 @@
+[LegacySession: saved at previous logout]
+count=0
+
+[Session: saved at previous logout]
+clientId1=10145dbd1dd000176832185500000007310004
+clientId2=10145dbd1dd000176676985200000010400007
+clientId3=10145dbd1dd000176843004800000011480006
+count=3
+program1=/usr/lib/DiscoverNotifier
+program2=/usr/bin/qbittorrent
+program3=zen
+restartCommand1=/usr/lib/DiscoverNotifier,-session,10145dbd1dd000176832185500000007310004_1768430499_304447
+restartCommand2=/usr/bin/qbittorrent,-session,10145dbd1dd000176676985200000010400007_1768430499_304551
+restartCommand3=/opt/zen-browser-bin/zen,--sm-client-id,10145dbd1dd000176843004800000011480006
+restartStyleHint1=0
+restartStyleHint2=0
+restartStyleHint3=0
+userId1=gabriel
+userId2=gabriel
+userId3=gabriel

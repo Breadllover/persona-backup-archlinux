@@ -1,0 +1,14 @@
+[General]
+Default Identity=1864546880
+
+[Identity #0]
+Default Domain=fedora
+Disable Fcc=false
+Disable Spam=false
+Identity=Gabriel
+Image Location=
+Inline Signature=
+Name=Gabriel
+Override Encryption Defaults=false
+Signature Enabled=false
+uoid=1864546880

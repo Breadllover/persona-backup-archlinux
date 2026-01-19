@@ -1,0 +1,23 @@
+{
+  "layer": "top",
+  "position": "bottom",
+  "height": 26,
+  "margin-bottom": 14,
+
+  "modules-left": ["custom/artist"],
+  "modules-right": ["custom/title"],
+
+  "custom/artist": {
+    "exec": "playerctl metadata --format '{{ artist }}'",
+    "interval": 1,
+    "tooltip": false,
+    "on-click": "playerctl play-pause"
+  },
+
+  "custom/title": {
+    "exec": "playerctl metadata --format '{{ title }}'",
+    "interval": 1,
+    "tooltip": false,
+    "on-click": "playerctl play-pause"
+  }
+}
